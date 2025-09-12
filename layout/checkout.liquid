@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="{{ locale }}" dir="{{ direction }}" class="{{ checkout_html_classes }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, height=device-height, minimum-scale=1.0, user-scalable=0">
+    <meta name="referrer" content="origin">
+
+    <title>{{ page_title }}</title>
+
+    {{ content_for_header }}
+
+    {{ checkout_stylesheets }}
+    {{ checkout_scripts }}
+  </head>
+  <body>
+    {{ skip_to_content_link }}
+
+    <header class="banner" data-header role="banner">
+      <div class="wrap">
+        {{ content_for_logo }}
+      </div>
+    </header>
+
+    {{ order_summary_toggle }}
+    <div class="content" data-content>
+      <div class="wrap">
+        <div class="main">
+          <header class="main__header" role="banner">
+            {{ content_for_logo }}
+            {{ breadcrumb }}
+            {{ alternative_payment_methods }}
+          </header>
+          <main class="main__content" role="main">
+            {{ content_for_layout }}
+          </main>
+          <footer class="main__footer" role="contentinfo">
+            {{ content_for_footer }}
+          </footer>
+        </div>
+        <aside class="sidebar" role="complementary">
+          <div class="sidebar__header">
+            {{ content_for_logo }}
+          </div>
+          <div class="sidebar__content">
+            {{ content_for_order_summary }}
+          </div>
+        </aside>
+      </div>
+    </div>
+    
+
+    
+    {% if first_time_accessed %}
+<!– BEGIN Google Customer Reviews –>
+<script src=”https://apis.google.com/js/platform.js?onload=renderOptIn” async defer></script>
+<script>
+  window.renderOptIn = function() {
+    window.gapi.load(‘surveyoptin', function() {
+      window.gapi.surveyoptin.render(
+        {
+          “merchant_id”: 7230726,
+          “order_id”: “{{ order.name }}”,
+          “email”: “{{ order.email }}”,
+          “delivery_country”: “{{ shipping_address.country_code }}”,
+          “estimated_delivery_date”: “{{ order.created_at | date:'%s' | plus:864000 | date:'%F' }}”
+        });
+    });
+  }
+  window.___gcfg = {
+  lang: ‘{{ shop_locale.iso_code }}'
+};
+</script>
+<!– END Google Customer Reviews –>
+{% endif %}
+
+    
+    {{ tracking_code }}
+<!-- Rebuy Speed Load Script -->
+<script async src="https://cdn.rebuyengine.com/onsite/js/rebuy.js?shop={{ shop.permanent_domain }}"></script>
+
+<!-- Widget : checkout.liquid version -->
+<div data-rebuy-id="156943"></div>
+<!-- End Widget : checkout.liquid version -->
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{% comment %}
+{%- liquid
+section 'cat_shop'
+section 'sea_heading'
+section 'search_page' -%} 
+<script>
+  var productList = []; 
+  {% for item in search.results %}
+    {% if item.object_type == 'product' %}
+      productList.push({{ item.id }});
+    {% endif %}
+  {% endfor %}
+  window.uetq = window.uetq || [];
+  window.uetq.push('event', '', {'ecomm_prodid': productList, 'ecomm_pagetype': 'searchresults'});   
+<script>
+{% endcomment %}
+{% render 'boost-sd-app', type: 'filter-product-list-turbo' %}

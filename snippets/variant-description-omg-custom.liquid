@@ -1,0 +1,24 @@
+<!-- snippets/variant-description-omg-custom.liquid -->
+
+<style>
+  [data-variant-description-app="custom description"]:empty {
+    display: none;
+  }
+</style>
+ <div id="available_date_div" data-variant-description-app="custom description" style="margin-bottom: 1rem;" aria-live="polite">{{- selected_variant_description -}}</div>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      console.log('dom loaded')
+      document.addEventListener('click', function (event) {
+          console.log('change event');
+          refreshAvailableDate();
+        });
+  });
+  const refreshAvailableDate = () => {
+    console.log({{product.metafields | json}})
+    const temp = '{{product.selected_or_first_available_variant.metafields['products']['aval_date'] }}'
+    const elem=document.getElementById("available_date_div");
+    elem.innerHTML=temp !== '-' ? `Available From: ${temp}` : '';
+  }
+  refreshAvailableDate();
+</script>
