@@ -1,0 +1,441 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "1650557664daec311b": {
+      "type": "slideshow",
+      "blocks": {
+        "16505576642f7aaf8d-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Web_Desktop.jpg",
+            "image_mb": "shopify://shop_images/WEB_MOBILE.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/zline-built-in-refrigerators",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16505576642f7aaf8d-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164497490096fe85f4": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2> EXPLORE THE BEST DEALS ON BUILT-INS <h2></h2>\n</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1664404192c68650cb": {
+      "type": "brand_list",
+      "blocks": {
+        "1664404192d76f6ef8-1": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/ZLINE-Logo--Square--Black--3000x3000_2.png",
+            "url": "shopify://collections/zline-built-in-refrigerators",
+            "open_link": "_blank"
+          }
+        },
+        "1664404192d76f6ef8-0": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Galanz_1.png",
+            "url": "shopify://collections/galanz-built-in-refrigeration",
+            "open_link": "_blank"
+          }
+        },
+        "1664404192d76f6ef8-5": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Summit_Appliances_1.png",
+            "url": "shopify://collections/summit-built-in-refrigeration",
+            "open_link": "_blank"
+          }
+        }
+      },
+      "block_order": [
+        "1664404192d76f6ef8-1",
+        "1664404192d76f6ef8-0",
+        "1664404192d76f6ef8-5"
+      ],
+      "settings": {
+        "title": "<h4> POPULAR BRANDS</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_11",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "brand_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "brand_hover": "0",
+        "loop": true,
+        "autoplay": true,
+        "au_time": 3,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "2",
+        "btn_owl": "2",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1664403227c4dc2d56": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "SHOP ALL BUILT-IN REFRIGERATION",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all products",
+        "style_title": "title_11",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "built-in-refrigerators",
+        "limit": 16,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 4,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "2",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "166267114685f3f7b6": {
+      "type": "banner2",
+      "blocks": {
+        "1662671145795065ec-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Fall_social3_570x630_19866de1-6a73-4ba2-a2dd-a627e6d260f9.jpg",
+            "url": "shopify://products/30-in-professional-4-gas-burners-dual-fuel-range-stainless-steel-ra30",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "1662671145795065ec-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Fall_social2_570x300_ad2f8d74-d003-44e3-bab7-0cd2b670b5db.jpg",
+            "url": "shopify://collections/zline-autograph-edition-appliances-up-to-60-off",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "5c5804da-bf54-439f-8c6b-c0bd2a67544f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Fall_social4_570x300_0a8710a6-bc49-4815-b2d4-084080643060.jpg",
+            "url": "shopify://collections/handcrafted-range-hoods",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "1662671145795065ec-0",
+        "1662671145795065ec-1",
+        "5c5804da-bf54-439f-8c6b-c0bd2a67544f"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "20",
+        "hoverz": true,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "settings": {
+        "title": "WHY SHOP TRHS?",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Are_Forno_Refrigerators_Goo_66c28af1-9aff-4273-b542-c2ea7f4cafad.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/are-forno-refrigerators-good",
+            "open_link": "_blank",
+            "cat_design": "2",
+            "title": "Are Forno Refrigerators Good?",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        },
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_ZLINE_36_French_Door_Refrig_d74478db-5512-4bac-85e5-f3ac61fba9ea.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/zline-36-french-door-refrigerator-review",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "ZLINE 36\" French Door Refrigerator Review",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        }
+      },
+      "block_order": [
+        "1631124665f6ead3d4-0",
+        "40235860-e871-4387-b2a0-a8f7d187fb68"
+      ],
+      "settings": {
+        "title": "FEATURED BUILT-IN REFRIGERATOR BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "ratio1_1",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": true,
+        "use_shadow": true,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "1650557664daec311b",
+    "164497490096fe85f4",
+    "1664404192c68650cb",
+    "1664403227c4dc2d56",
+    "166267114685f3f7b6",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

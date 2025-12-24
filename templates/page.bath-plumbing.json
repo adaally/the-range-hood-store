@@ -1,0 +1,606 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "1631116605c04c5304": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1>Bathroom Plumbing</h1>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16385690832e182aec": {
+      "type": "tab_collection",
+      "blocks": {
+        "1638569082ab5f5c3f-0": {
+          "type": "collection",
+          "settings": {
+            "title": "Bath Faucets",
+            "collection": "bathroom-sink-faucets",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "1638569082ab5f5c3f-1": {
+          "type": "collection",
+          "settings": {
+            "title": "Vessel Faucets",
+            "collection": "vessel-faucet",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "1638569082ab5f5c3f-2": {
+          "type": "collection",
+          "settings": {
+            "title": "Shower Systems",
+            "collection": "shower-systems",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "c3241aab-adec-40dc-ba6e-13866f80a0eb": {
+          "type": "collection",
+          "settings": {
+            "title": "Bathtubs",
+            "collection": "bathtubs",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "272f7895-e379-4974-90d5-225c4a5f40ea": {
+          "type": "collection",
+          "settings": {
+            "title": "Bathroom Vanities",
+            "collection": "bathroom-vanities",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "181dd9e5-4df8-476e-91bd-4c98de1a966f": {
+          "type": "collection",
+          "settings": {
+            "title": "Bathroom Sinks",
+            "collection": "bathroom-sinks",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        }
+      },
+      "block_order": [
+        "1638569082ab5f5c3f-0",
+        "1638569082ab5f5c3f-1",
+        "1638569082ab5f5c3f-2",
+        "c3241aab-adec-40dc-ba6e-13866f80a0eb",
+        "272f7895-e379-4974-90d5-225c4a5f40ea",
+        "181dd9e5-4df8-476e-91bd-4c98de1a966f"
+      ],
+      "settings": {
+        "title": "<h4> SHOP BY CATEGORY <h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1638569135bf2802f2": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "SHOP ALL BATHROOM PLUMBING",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "bathroom-plumbing",
+        "limit": 16,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631115741cdf3a0ca": {
+      "type": "banner_collection",
+      "blocks": {
+        "1631115741cdf3a0ca-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/zline-bathroom-shower-faucet-51-0069-GM-lifestyle-center.jpg",
+            "pos_img": "center center",
+            "size_img": "cover",
+            "link_img1": "https://therangehoodstore.com/a/blog/how-to-transform-your-bathroom-5-tips",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 50,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1631115741cdf3a0ca-0"
+      ],
+      "settings": {
+        "title": "<h4>SHOWER SYSTEMS</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "shower-systems",
+        "limit": 4,
+        "space": 30,
+        "col_pr": "6",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "show_border": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "img_pos": "left",
+        "se_height": "default",
+        "se_height_tb": "500px",
+        "se_height_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1"
+      }
+    },
+    "1631054593357039e2": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "COMPLETE THE LOOK",
+        "sub_title": "",
+        "sub_font": "1",
+        "btn_title": "See all products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "bathroom-hardware",
+        "limit": 16,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163069951252cc3360": {
+      "type": "banner",
+      "blocks": {
+        "16306995128bb3ad57-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Affirm--Banners--3000x300_635752c7-dbef-41bb-9b83-2769cbb99ba7.png",
+            "img_align": "center",
+            "url": "shopify://pages/affirm",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "16306995128bb3ad57-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "12",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1638571125afd2363f": {
+      "type": "feature_columns",
+      "blocks": {
+        "16385711258b78939e-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16385711258b78939e-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Fast & Free Shipping*",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16385711258b78939e-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "16385711258b78939e-0",
+        "16385711258b78939e-1",
+        "16385711258b78939e-2"
+      ],
+      "settings": {
+        "title": "<h3>WHY SHOP TRHS?</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16311264500f17afda": {
+      "type": "feature_columns",
+      "blocks": {
+        "7d77d300-d27e-48f7-905c-1aab7e9cd84c": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Is_Premier_Copper_Products_46f9df7a-15b2-4e84-8d30-ec51f44f70c5.png",
+            "title": "Is Premier Copper Products a Good Brand?",
+            "text": "",
+            "button_label": "Read",
+            "button_link": "https://therangehoodstore.com/a/blog/is-premier-copper-products-a-good-brand",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16311264500f17afda-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_How_To_Transform_Your_Bathr_3af0dee2-610c-44e4-b47d-dc472efa1730.png",
+            "title": "How To Transform Your Bathroom - 5 Tips",
+            "text": "",
+            "button_label": "Read",
+            "button_link": "https://therangehoodstore.com/a/blog/how-to-transform-your-bathroom-5-tips",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "7d77d300-d27e-48f7-905c-1aab7e9cd84c",
+        "16311264500f17afda-0"
+      ],
+      "settings": {
+        "title": "FEATURED BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "6",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tl",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "1631116605c04c5304",
+    "16385690832e182aec",
+    "1638569135bf2802f2",
+    "1631115741cdf3a0ca",
+    "1631054593357039e2",
+    "163069951252cc3360",
+    "1638571125afd2363f",
+    "16311264500f17afda"
+  ]
+}

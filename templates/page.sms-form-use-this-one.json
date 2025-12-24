@@ -1,0 +1,202 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16334543216059bf4e": {
+      "type": "rich_text",
+      "settings": {
+        "title": "Sign Up for SMS",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "25px,,50px,",
+        "pd": "100px,100px,35px,100px",
+        "mg_mb": "",
+        "pd_mb": ",5px,-10px,5px"
+      }
+    },
+    "cd86fbdf-3776-4644-9cfb-9a5c2a8af629": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<div class=\"klaviyo-form-UaAcbc\"></div>",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<h3>WHY SHOP TRHS?</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_What_is_the_Best_30_Inch_Ra_e3d1fe0b-b83b-4d81-9f2a-1047f8a007f2.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/zline-ra30-review",
+            "open_link": "_blank",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        },
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/zline-refrigerator-review.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/zline-36-french-door-refrigerator-review",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "1631124665f6ead3d4-0",
+        "40235860-e871-4387-b2a0-a8f7d187fb68"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "POPULAR BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "ratio4_3",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16334543216059bf4e",
+    "cd86fbdf-3776-4644-9cfb-9a5c2a8af629",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

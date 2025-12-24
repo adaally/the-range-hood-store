@@ -1,0 +1,48 @@
+.cs-banner-slider {
+    .cs-grid {
+        &:hover {
+            .swiper-button-next, .swiper-button-prev {
+                display: flex;
+            }
+        }
+    }
+    img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    button {
+        min-height: unset;
+    }    
+    .swiper-button-next, .swiper-button-prev {
+        display: none;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 1px solid #000;
+        transition: all 0.4s;
+        &:after {
+            color: #000;
+            font-size: 14px;
+        }
+        &:hover {
+            background: #eab538;
+            border: 1px solid #eab538;
+            &:after {
+                color: #fff;
+            }
+        }        
+    }    
+    .swiper-pagination-bullet {
+        background: #fff;
+        border: 1px solid #272625;
+        width: 12px;
+        height: 12px;
+    }
+    .swiper-pagination-bullet-active {
+        background: #fff;
+    }
+    .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+        bottom: 10px;
+    }
+}

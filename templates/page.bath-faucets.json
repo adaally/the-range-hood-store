@@ -1,0 +1,506 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16334543216059bf4e": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2>SHOP BATHROOM FAUCETS</h2>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "100px,100px,35px,100px",
+        "mg_mb": "",
+        "pd_mb": ",5px,-10px,5px"
+      }
+    },
+    "16334543279bd0c8a0": {
+      "type": "tab_collection",
+      "blocks": {
+        "16334543279bd0c8a0-0": {
+          "type": "collection",
+          "settings": {
+            "title": "Bathroom Faucets",
+            "collection": "bathroom-sink-faucets",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "16334543279bd0c8a0-1": {
+          "type": "collection",
+          "settings": {
+            "title": "Vessel Faucets",
+            "collection": "vessel-faucet",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "5390b880-0f13-4336-8595-7f48e95691fc": {
+          "type": "collection",
+          "settings": {
+            "title": "Wall Mount Faucets",
+            "collection": "wall-mount-faucets",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        }
+      },
+      "block_order": [
+        "16334543279bd0c8a0-0",
+        "16334543279bd0c8a0-1",
+        "5390b880-0f13-4336-8595-7f48e95691fc"
+      ],
+      "settings": {
+        "title": "<h4>SHOP BY TYPE</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1638483188dadde708": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h4>BEST-SELLING BATH FAUCETS<h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1638482846f885a650": {
+      "type": "banner_collection",
+      "blocks": {
+        "1638482846dc2b2be2-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Zline-Bathroom--Bath-Faucet--26-0071-GM--Side-View.jpg",
+            "pos_img": "right center",
+            "size_img": "cover",
+            "link_img1": "",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 50,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1638482846dc2b2be2-0"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "bathroom-sink-faucets",
+        "limit": 4,
+        "space": 30,
+        "col_pr": "6",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "show_border": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "img_pos": "left",
+        "se_height": "default",
+        "se_height_tb": "500px",
+        "se_height_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "3",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1"
+      }
+    },
+    "163111897627fcac0e": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h4> SHOP ALL BATH FAUCETS <h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all kitchen faucets",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "bathroom-sink-faucets",
+        "limit": 20,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124537cda27e46": {
+      "type": "banner",
+      "blocks": {
+        "1631124537cda27e46-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Affirm--Banners--3000x300_635752c7-dbef-41bb-9b83-2769cbb99ba7.png",
+            "img_align": "center",
+            "url": "shopify://pages/affirm",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "1631124537cda27e46-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "12",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16505603177a7f925c": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h4>MORE ABOUT BATHROOM FAUCETS</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>Show off your bathroom with a new bathroom faucet from The Range Hood Store. When choosing your faucet, you want something functional and has some personality. Shop our selection of bath faucets in various styles and finishes that match any home, whether looking for a polished gold single handle faucet or a brushed nickel dual handle faucet, The Range Hood Store has a style to match your bathroom’s modern or contemporary style. Whether you are remodeling or redecorating your bathroom, choosing the right bathroom faucet can make a difference to your space. Want to know just how good our ZLINE bathroom faucets are? Check out our <a href=\"https://therangehoodstore.com/a/blog/is-zline-a-good-brand\"><span style=\"text-decoration:underline\">Is ZLINE a Good Brand</span></a> blog. The Range Hood Store is here to make your bathroom the one you have always dreamed of, no matter its size. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "settings": {
+        "title": "<h3>WHY SHOP TRHS?</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Is_Premier_Copper_Products_d198111e-13cd-4743-9b69-81c9d15fe8b4.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/is-premier-copper-products-a-good-brand",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "Is Premier Copper Products a Good Brand?",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        },
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_How_To_Transform_Your_Bathr_1342b599-db9c-4f37-98b7-cd574effff77.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/how-to-transform-your-bathroom-5-tips",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "How To Transform Your Bathroom - 5 Tips",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        }
+      },
+      "block_order": [
+        "40235860-e871-4387-b2a0-a8f7d187fb68",
+        "1631124665f6ead3d4-0"
+      ],
+      "settings": {
+        "title": "POPULAR BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "ratio1_1",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": true,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 10,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16334543216059bf4e",
+    "16334543279bd0c8a0",
+    "1638483188dadde708",
+    "1638482846f885a650",
+    "163111897627fcac0e",
+    "1631124537cda27e46",
+    "16505603177a7f925c",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

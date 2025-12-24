@@ -1,0 +1,579 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16334543216059bf4e": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1>KUCHT APPLIANCES </h1>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "100px,100px,35px,100px",
+        "mg_mb": "",
+        "pd_mb": ",5px,-10px,5px"
+      }
+    },
+    "1650648006ee85e909": {
+      "type": "banner2",
+      "blocks": {
+        "165064800564714b9d-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Kucht--landing--570x630.jpg",
+            "url": "shopify://collections/kucht-professional-appliances",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "165064800564714b9d-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Kucht--landing--570x300.jpg",
+            "url": "shopify://collections/kucht-ranges",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "57dceb2f-4b3a-4e99-8c96-f9983c51b2fa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Kucht--landing--refrigerator--570x300.jpg",
+            "url": "shopify://collections/kucht-refrigeration",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "165064800564714b9d-0",
+        "165064800564714b9d-1",
+        "57dceb2f-4b3a-4e99-8c96-f9983c51b2fa"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "hoverz": false,
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16560887064ec40d80": {
+      "type": "tab_collection",
+      "blocks": {
+        "1656088706aa23d4e5-0": {
+          "type": "collection",
+          "settings": {
+            "title": "Ranges",
+            "collection": "kucht-ranges",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "03fcc2c7-e3bd-473b-aab4-eaffd124968b": {
+          "type": "collection",
+          "settings": {
+            "title": "Cooktops",
+            "collection": "kucht-cooktops",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "1656088706aa23d4e5-1": {
+          "type": "collection",
+          "settings": {
+            "title": "Range Hoods",
+            "collection": "kucht-range-hoods",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "1656088706aa23d4e5-2": {
+          "type": "collection",
+          "settings": {
+            "title": "Refrigerators",
+            "collection": "kucht-refrigeration",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "12fff5d2-cb86-4724-9c3e-6fa4c44a601b": {
+          "type": "collection",
+          "settings": {
+            "title": "Dishwashers",
+            "collection": "kucht-dishwashers",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "82b32a03-a50f-4cdc-9549-677e4b3c2ad2": {
+          "type": "collection",
+          "settings": {
+            "title": "Cookware Sets",
+            "collection": "kucht-cookware-sets",
+            "limit": 12,
+            "space": 30,
+            "use_pagination": "none",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        }
+      },
+      "block_order": [
+        "1656088706aa23d4e5-0",
+        "03fcc2c7-e3bd-473b-aab4-eaffd124968b",
+        "1656088706aa23d4e5-1",
+        "1656088706aa23d4e5-2",
+        "12fff5d2-cb86-4724-9c3e-6fa4c44a601b",
+        "82b32a03-a50f-4cdc-9549-677e4b3c2ad2"
+      ],
+      "settings": {
+        "title": "<h4> SHOP KUCHT CATEGORIES <h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163111897627fcac0e": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "SHOP ALL KUCHT APPLIANCES",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all kitchen faucets",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "kucht-professional-appliances",
+        "limit": 20,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 6.5,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1648054231397072b8": {
+      "type": "slideshow",
+      "blocks": {
+        "1648054231bc9bcf1a-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Banner--icons_3000x1000_0005b574-8ad7-4f85-a88f-bd1d11780da2.jpg",
+            "image_mb": "shopify://shop_images/TRHS--Banner--icons_750x1100_d8df3911-1276-4185-a874-e864f52be89c.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/kitchen-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1648054231bc9bcf1a-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1650057099431d51e1": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h4> MORE ABOUT KUCHT APPLIANCES</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>You’re probably in the position of renovating your kitchen shopping for new kitchen appliances. A question we get asked at The Range Hood Store is, is Kucht a good brand? Headquartered in Clifton, New Jersey, Kucht is making itself known far and wide in the world of professional class ranges and kitchen appliances. All Kucht ranges and appliances are made with functionality, quality, and design at the forefront of everything they do. Outside these qualities, our customers really enjoy how affordable and reliable their appliances are. One thing that sets Kucht apart is how long lasting, and little maintainence their appliances require. Their appliances don’t contain any computers or digital displays, making it as simple as possible to use and repair. <br/><br/></p><p>Some of Kucht’s top-selling appliances include the <a href=\"https://therangehoodstore.com/products/kucht-all-gas-36-professional-class-range-in-stainless-steel-with-color-options-kng361\"><span style=\"text-decoration:underline\">Kucht 36 in. 5.2 cu. ft. Professional All Gas Range in Stainless Steel with Color Options (KNG361)</span></a>, <a href=\"https://therangehoodstore.com/products/kucht-all-gas-48-professional-class-range-in-stainless-steel-with-color-options-kng481\"><span style=\"text-decoration:underline\">Kucht 48 in. 6.7 cu. ft. Professional All Gas Range in Stainless Steel with Color Options (KNG481)</span></a>, and <a href=\"https://therangehoodstore.com/products/kucht-36-wall-mounted-range-hood-in-stainless-steel-krh3610a\"><span style=\"text-decoration:underline\">Kucht 36 in. Wall Mounted Range Hood in Stainless Steel (KRH3610A)</span></a>. These appliances are the perfect combination of reliable and affordable, not to mention all Kucht appliances come with a 4-year parts and labor warranty which among the best warranties in the industry. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "settings": {
+        "title": "<h4> WHY SHOP TRHS?</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/How_to_Maximize_Your_Kitchen_Space.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/how-to-maximize-your-kitchen-space",
+            "open_link": "_blank",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        },
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Our_Top_Picks_For_48_Ra.png",
+            "img_align": "center",
+            "url": "shopify://blogs/the-range-hood-store-blog/our-top-picks-for-48-range-hoods",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "1631124665f6ead3d4-0",
+        "40235860-e871-4387-b2a0-a8f7d187fb68"
+      ],
+      "settings": {
+        "title": "<h4> POPULAR BLOGS</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "ratio4_3",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16334543216059bf4e",
+    "1650648006ee85e909",
+    "16560887064ec40d80",
+    "163111897627fcac0e",
+    "1648054231397072b8",
+    "1650057099431d51e1",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

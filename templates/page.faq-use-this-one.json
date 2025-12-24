@@ -1,0 +1,177 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16414191846c54e080": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1>Frequently Asked Questions</h1>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16414220341303a3c7": {
+      "type": "faq",
+      "blocks": {
+        "16414220330e319469-0": {
+          "type": "faq",
+          "settings": {
+            "title": "What are the accepted payment methods?",
+            "content": "<ul><li><strong>All major credit and debit cards, including VISA, MasterCard, Discover, and American Express</strong></li><li><strong>Apple Pay</strong></li><li><strong>PayPal</strong></li><li><strong>Shop Pay<br/></strong></li></ul>"
+          }
+        },
+        "16414220330e319469-1": {
+          "type": "faq",
+          "settings": {
+            "title": "What is the shipping time frame (lead time)?",
+            "content": "<p>You can find all of the shipping lead times from all brands in the<strong> </strong><a href=\"https://therangehoodstore.com/pages/shipping-policy\"><strong>Shipping Policy</strong></a><strong>! </strong></p><p><em><strong>*These are The Range Hood Store’s general guidelines of processing order shipments. Shipping time may vary based on: delivery location, item allocation, and other logistical factors.*</strong></em></p>"
+          }
+        },
+        "16414220330e319469-2": {
+          "type": "faq",
+          "settings": {
+            "title": "What is the shipping policy?",
+            "content": "<p><strong>You can find the </strong><a href=\"https://therangehoodstore.com/pages/shipping-policy\" title=\"https://therangehoodstore.com/pages/shipping-policy\"><strong>shipping policy</strong></a><strong> across all brands!</strong></p>"
+          }
+        },
+        "16414220330e319469-3": {
+          "type": "faq",
+          "settings": {
+            "title": "How do I obtain an order confirmation?",
+            "content": "<ul><li><strong>A valid email address must be provided during the checkout process.</strong></li><li><strong>All orders are subject to verification and approval.</strong></li><li><strong>An email confirmation from our secure payment server will accompany all approved orders.</strong></li><li><strong>All shipped orders will be followed by an email confirmation including tracking number(s) and shipping carrier contact information. Please check your junk or spam folder if you do not see your order confirmation.</strong></li></ul>"
+          }
+        },
+        "16414220330e319469-4": {
+          "type": "faq",
+          "settings": {
+            "title": "Are there financing options available?",
+            "content": "<p><strong>The Range Hood Store offers financing options through </strong><a href=\"https://therangehoodstore.com/pages/affirm\" target=\"_blank\" title=\"Pay with Affirm\"><strong>Affirm</strong></a><strong>. Through Affirm financing, we offer financing terms on applicable products. Terms and conditions of using Affirm can be found on their website along with the necessary forms for pre-qualifying for financing.</strong></p>"
+          }
+        },
+        "16414220330e319469-5": {
+          "type": "faq",
+          "settings": {
+            "title": "Can I cancel or change my order?",
+            "content": "<p><strong>Contact our Customer Care Department at 1 (877) 744-4517 within 24 hours for assistance with order cancellations and changes. For cancellations, customers are subject to a return shipping/re-consignment fee that will be deducted from the total refund if canceled after 24 hours. Order changes must be made within 24 hours (prior to order shipment), otherwise, the customer will have to either cancel and re-order, or follow the process of an exchange.</strong></p>"
+          }
+        },
+        "94d38204-5594-4c70-b52c-e285a56d5668": {
+          "type": "faq",
+          "settings": {
+            "title": "What is the status of my order?",
+            "content": "<p><strong>Once your order ships out, you will receive an email with your tracking number(s). Please search the tracking provided on the corresponding shipping carrier website to view the estimated day of delivery.</strong></p>"
+          }
+        },
+        "76e150fe-53fc-431a-ac8d-4848db815816": {
+          "type": "faq",
+          "settings": {
+            "title": "What is the return policy?",
+            "content": "<p><strong>You can review The Range Hood Store's </strong><a href=\"https://therangehoodstore.com/pages/returns-refunds\"><strong>Return Policy here</strong></a><strong>. </strong></p>"
+          }
+        },
+        "579d8579-0c5a-4899-83de-ca569ed82284": {
+          "type": "faq",
+          "settings": {
+            "title": "Can I buy an extended warranty?",
+            "content": "<p><strong>We offer customers the option of purchasing a 3 or 5 year Appliance Protection Plan with In-Home Service on all products sold on the The Range Hood Store. This protection plan includes both parts and service claims. All warranty claims are submitted to our trusted nationwide servicing partner New Leaf. This allows you to have complete peace of mind by having added protection on your new appliance.</strong></p><p><strong>Appliance Protection Plans can be purchased separately up to 9 months after the item(s) have been purchased. Extended Appliance Protection Plans come into effect after the manufacturer warranty included with the product has expired.</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "16414220330e319469-0",
+        "16414220330e319469-1",
+        "16414220330e319469-2",
+        "16414220330e319469-3",
+        "16414220330e319469-4",
+        "16414220330e319469-5",
+        "94d38204-5594-4c70-b52c-e285a56d5668",
+        "76e150fe-53fc-431a-ac8d-4848db815816",
+        "579d8579-0c5a-4899-83de-ca569ed82284"
+      ],
+      "custom_css": [
+        ".sp-tab-content a {text-decoration: underline;}"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "faq_des": "1",
+        "active_first": true,
+        "use_pr": false,
+        "layout": "container",
+        "cl_bg": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "section_bg_color": "#ffffff",
+        "tt_cl": "#ffffff",
+        "hd_bg": "#ffffff",
+        "hd_cl": "#222222",
+        "hd_bg_atc": "#eab538",
+        "hd_cl_atc": "#ffffff",
+        "btn_bg": "#eab538",
+        "btn_cl": "#ffffff",
+        "btn_bg_atc": "#ffffff",
+        "btn_cl_atc": "#000000",
+        "ct_bg": "#ffffff",
+        "ct_cl": "#222222",
+        "bd_cl": "#f5f5f5",
+        "mg": "-100PX",
+        "pd": "100px,,100px,",
+        "mg_mb": "",
+        "pd_mb": "50px,,50px,"
+      }
+    },
+    "1657143970c985be5f": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"h5\">STILL HAVE QUESTIONS?</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>Reach out to our dedicated team to be assisted with any inquiries you may have. Feel free to call at 1 (877) 977-6824 or email contact@therangehoodstore.com. You can <a href=\"https://therangehoodstore.com/pages/contact-us\" title=\"https://therangehoodstore.com/pages/contact-us\">find more information on our Contact us page by clicking here</a>!</p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16414191846c54e080",
+    "16414220341303a3c7",
+    "1657143970c985be5f"
+  ]
+}

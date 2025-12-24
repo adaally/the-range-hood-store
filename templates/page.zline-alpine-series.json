@@ -1,0 +1,446 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16305992807c9ae4a6": {
+      "type": "banner",
+      "blocks": {
+        "16305992807c9ae4a6-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/trhs--alpine--launch--1000x350.png",
+            "img_align": "center",
+            "url": "",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "16305992807c9ae4a6-0"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "12",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16318116767591331c": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "Shop ZLINE Alpine Series Range Hoods",
+        "sub_title": "",
+        "sub_font": "1",
+        "btn_title": "See all products",
+        "style_title": "title_10",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "alpine-series",
+        "limit": 50,
+        "space": 30,
+        "use_pagination": "none",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1632957938bd74c98b": {
+      "type": "feature_columns",
+      "blocks": {
+        "1632957938bd74c98b-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--stainless--steel--range--hood--ALP10UC-36--grate-detail.jpg",
+            "title": "Dishwasher-Safe Filters",
+            "text": "<p>Cleaning your range hood has never been easier with ZLINE's easy to remove and replace dishwasher-safe baffle filters.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1632957938bd74c98b-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--stainless--steel--wall--mounted--ALP--series--range--hood--remote_b7c7b84f-ea95-4d2c-aca0-f09cb080e7be.jpg",
+            "title": "4-Speed Remote Control",
+            "text": "<p>ADA Compliant, each Alpine Series range hood comes with a 4-speed remote control that can be used up to 30 feet away.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1632957938bd74c98b-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--stainless--steel--range--hood--ALP10UC-36--light-detail.jpg",
+            "title": "LED Lighting",
+            "text": "<p>Each range hood comes equipped with energy efficient built-in dimmable LED lighting.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1632957938bd74c98b-0",
+        "1632957938bd74c98b-1",
+        "1632957938bd74c98b-2"
+      ],
+      "settings": {
+        "title": "<h3>Alpine Series Top Features</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163155264372e21412": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h3>Shop a Range to Match</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See All Ranges",
+        "style_title": "title_10",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "stainless-steel-ranges",
+        "limit": 16,
+        "space": 30,
+        "use_pagination": "none",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "dark",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 7,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163060508013d890f5": {
+      "type": "banner",
+      "blocks": {
+        "163060508013d890f5-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Affirm--TRHS--Banner--white--1000x350.jpg",
+            "img_align": "center",
+            "url": "shopify://pages/affirm",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "163060508013d890f5-0"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "12",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631811667d79b58af": {
+      "type": "feature_columns",
+      "blocks": {
+        "1631811667d79b58af-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Fast & Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your kitchen or bath project. That's why we offer fast & free shipping, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1631811667d79b58af-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality & Reliable Service",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1631811667d79b58af-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Product Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1631811667d79b58af-0",
+        "1631811667d79b58af-1",
+        "1631811667d79b58af-2"
+      ],
+      "settings": {
+        "title": "<h3>WHY SHOP TRHS?</h3>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 20.5,
+        "fs_txt": 15,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1630605603eec75d50": {
+      "type": "banner",
+      "blocks": {
+        "1630605603eec75d50-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Square.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/range-hood-buyers-guide-finding-the-perfect-match-for-your-home",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        },
+        "1630605603eec75d50-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Square_7.jpg",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/why-you-need-a-range-hood-with-crownsound",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "1630605603eec75d50-0",
+        "1630605603eec75d50-1"
+      ],
+      "settings": {
+        "title": "<h3>Featured Blogs</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": true,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16305992807c9ae4a6",
+    "16318116767591331c",
+    "1632957938bd74c98b",
+    "163155264372e21412",
+    "163060508013d890f5",
+    "1631811667d79b58af",
+    "1630605603eec75d50"
+  ]
+}

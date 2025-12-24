@@ -1,0 +1,54 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "1655153006b11dbe73": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1 class=\"h4 sales-form\">HAVE A SALES OR PRODUCT INQUIRY?</h1>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>Fill out your question in the description below and a member of our sales team will assist you shortly!</p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1655153025f01d1218": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<meta http-equiv=\"Content-type\" content=\"text/html; charset=UTF-8\">\n<title>Form with reCAPTCHA Verification</title>\n<script src=\"https://www.google.com/recaptcha/api.js\" async=\"\" defer></script>\n<script>\n    function enableSubmitButton() {\n        document.getElementById('submitBtn').disabled = false;\n        document.getElementById('recaptchaError').style.display = 'none';\n    }\n    function timestamp() { var response = document.getElementById(\"g-recaptcha-response\"); if (response == null || response.value.trim() == \"\") { var elems = JSON.parse(document.getElementsByName(\"captcha_settings\")[0].value); elems[\"ts\"] = JSON.stringify(new Date().getTime()); document.getElementsByName(\"captcha_settings\")[0].value = JSON.stringify(elems); } } setInterval(timestamp, 500);\n</script>\n<form action=\"https://webto.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8\" method=\"POST\">\n    <input type=\"hidden\" name=\"captcha_settings\" value='{\"keyname\":\"RKB_TRHS_Captcha3\",\"fallback\":\"true\",\"orgId\":\"00D3k000000vNTo\",\"ts\":\"\"}'>\n    <input type=\"hidden\" name=\"orgid\" value=\"00D3k000000vNTo\">\n    <input type=\"hidden\" name=\"retURL\" value=\"http://therangehoodstore.com\">\n    \n    <label for=\"name\"><b>Contact Name *</b></label><br>\n    <input id=\"name\" maxlength=\"80\" name=\"name\" size=\"20\" type=\"text\" required=\"\"><br><br>\n    \n    <label for=\"email-form\"><b>Email *</b></label><br>\n    <input id=\"email-form\" maxlength=\"80\" name=\"email\" size=\"20\" type=\"text\" required=\"\"><br><br>\n    \n    <label for=\"phone\"><b>Phone *</b></label><br>\n    <input id=\"phone\" maxlength=\"40\" name=\"phone\" size=\"20\" type=\"text\" required=\"\"><br><br>\n    \n    <label for=\"subject\"><b>Appliance Category *</b></label><br>\n    <select id=\"subject\" name=\"subject\" required=\"\">\n        <option disabled selected value=\"\">--None--</option>\n        <option value=\"Cooking\">Cooking</option>\n        <option value=\"Dishwashers\">Dishwashers</option>\n        <option value=\"Plumbing\">Plumbing</option>\n        <option value=\"Refrigeration\">Refrigeration</option>\n        <option value=\"Venting\">Venting</option>\n        <option value=\"Lighting\">Lighting</option>\n        <option value=\"Appliance Packages\">Appliance Packages</option>\n    </select><br><br>\n    \n    <label for=\"description\"><b>Description *</b></label><br>\n    <textarea id=\"description\" name=\"description\" required=\"\"></textarea><br><br>\n    \n    <input type=\"hidden\" id=\"origin\" name=\"origin\" value=\"Web - therangehoodstore.com\">\n    <input type=\"hidden\" id=\"type\" name=\"type\" value=\"TRHS Product Inquiry\">\n    <div id=\"recaptchaError\">Please complete the reCaptcha before submitting your case.</div>\n    <div class=\"g-recaptcha\" data-sitekey=\"6LfC6HkpAAAAABJw68jAJrgAaNItpZYIGOwkmeB3\" data-callback=\"enableSubmitButton\">\n    </div>\n    <br>\n    <input type=\"submit\" name=\"submit\" id=\"submitBtn\" value=\"Submit\" disabled>\n</form>",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "1655153006b11dbe73",
+    "1655153025f01d1218"
+  ]
+}

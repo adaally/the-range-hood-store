@@ -1,0 +1,23 @@
+<script>
+if(typeof Elspw !== 'undefined'){
+Elspw.filterAllowedAlerts = function(allowedAlerts, product){
+return allowedAlerts.filter(function(a){
+  let check = true;
+  product.variants.forEach(variant => {
+    if(variant['id'] == product.variant_id && variant['policy'] == 'deny'){
+      check = false;
+    }
+  });
+  return check;
+});
+}
+}
+  
+  window.onload = function() {
+    $('.elspw-content').on('click', '.remodal-confirm', function(){
+      setTimeout(() => {$('.single_add_to_cart_button').click()}, 1000);
+  });                      
+  };
+  
+ 
+</script>

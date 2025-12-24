@@ -1,0 +1,604 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16354414596ddcb6de": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1> SHOP COOKING APPLIANCES </h1>",
+        "sub_title": "Browse Our Collection of Professional Ranges, Microwaves, Cooktops, and Wall Ovens",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "50px",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163579890900c2e1df": {
+      "type": "feature_columns",
+      "blocks": {
+        "163579890900c2e1df-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/pf-54a84c47--zlineprofessionalstainlesssteeldualfuelrangeRA48hero.png",
+            "title": "",
+            "text": "",
+            "button_label": "Shop Ranges",
+            "button_link": "shopify://collections/freestanding-ranges",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "163579890900c2e1df-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--professional--stainless--steel--wall--oven--AWS30--side--hero.jpg",
+            "title": "",
+            "text": "",
+            "button_label": "Shop Wall Ovens",
+            "button_link": "shopify://collections/wall-ovens",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "163579890900c2e1df-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/pf-a84c474c--MWOOTR30S01R01C23.png",
+            "title": "",
+            "text": "",
+            "button_label": "Shop Microwaves",
+            "button_link": "shopify://collections/microwaves",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "96c181bd-fb68-46da-a801-f660f27dc873": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/pf-4c474c04--zlineprofessionalinductioncooktopRCIND36main-1.png",
+            "title": "",
+            "text": "",
+            "button_label": "Shop Cooktops",
+            "button_link": "shopify://collections/cooktops",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "163579890900c2e1df-0",
+        "163579890900c2e1df-1",
+        "163579890900c2e1df-2",
+        "96c181bd-fb68-46da-a801-f660f27dc873"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "6",
+        "pos_text": "default",
+        "space": 13,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1635788662f6dd2289": {
+      "type": "collection-list_packery",
+      "blocks": {
+        "e60aa6d4-15df-4445-ab7e-22b8e8b147d7": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify://shop_images/zline--professional--black--stainless--steel--range--RABZ-48-G--side--lifestyle-2_2.jpg",
+            "img_align": "center",
+            "title": "ZLINE's Exclusive Autograph Edition",
+            "url": "shopify://pages/autograph-edition"
+          }
+        },
+        "1635788662f6dd2289-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify://shop_images/nestrs_RA-36_8KL3S-36.jpg",
+            "img_align": "center",
+            "title": "Stainless Steel",
+            "url": "shopify://collections/stainless-steel-kitchen-appliances"
+          }
+        },
+        "1635788662f6dd2289-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify://shop_images/zline--professional--black--stainless--steel--range--RGB-36--side--lifestyle_1.jpg",
+            "img_align": "center",
+            "title": "Black Stainless",
+            "url": "shopify://collections/black-stainless-steel-cooking"
+          }
+        },
+        "4d384977-f4dc-4b74-afe5-c926d9766ea8": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "",
+            "image": "shopify://shop_images/130218025_430708837940397_1050122520928346835_n.jpg",
+            "img_align": "center",
+            "title": "Matte & Gloss",
+            "url": "shopify://collections/matte-gloss-cooking"
+          }
+        },
+        "1635788662f6dd2289-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify://shop_images/zline-professional-gas-range-RAS-SN-60-customer-photo6.jpg",
+            "img_align": "center",
+            "title": "ZLINE's DuraSnow",
+            "url": "shopify://collections/zline-durasnow-appliances"
+          }
+        }
+      },
+      "block_order": [
+        "e60aa6d4-15df-4445-ab7e-22b8e8b147d7",
+        "1635788662f6dd2289-0",
+        "1635788662f6dd2289-1",
+        "4d384977-f4dc-4b74-afe5-c926d9766ea8",
+        "1635788662f6dd2289-2"
+      ],
+      "settings": {
+        "title": "<h4> SHOP BY FINISH <h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "hoverz": true,
+        "cat_design": "2",
+        "cat_space": "30",
+        "spn_txt": "Shop now",
+        "pr_txt": "products",
+        "cat_lay4": 1,
+        "cat_lay5": 1,
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1648159162090275b8": {
+      "type": "slideshow",
+      "blocks": {
+        "1648159161321cb7e6-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Banner--icons_3000x1000_0005b574-8ad7-4f85-a88f-bd1d11780da2.jpg",
+            "image_mb": "shopify://shop_images/TRHS--Banner--icons_750x1100_d8df3911-1276-4185-a874-e864f52be89c.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/kitchen-appliance-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1648159161321cb7e6-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163155264372e21412": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h4>SHOP ALL COOKING PRODUCTS</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "View All Products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "all-cooking",
+        "limit": 50,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "dark",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 7,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1635441465598bea03": {
+      "type": "tab_collection",
+      "blocks": {
+        "1635441465598bea03-0": {
+          "type": "collection",
+          "settings": {
+            "title": "Range Doors",
+            "collection": "range-doors",
+            "limit": 6,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "1635441465598bea03-2": {
+          "type": "collection",
+          "settings": {
+            "title": "Brass Burners",
+            "collection": "brass-burners",
+            "limit": 6,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "1635441465598bea03-1": {
+          "type": "collection",
+          "settings": {
+            "title": "Range Finish Samples",
+            "collection": "range-samples",
+            "limit": 6,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "4",
+            "col_pr_tb": "4",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        }
+      },
+      "block_order": [
+        "1635441465598bea03-0",
+        "1635441465598bea03-2",
+        "1635441465598bea03-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "SHOP ACCESSORIES",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16505606100186525c": {
+      "type": "rich_text",
+      "settings": {
+        "title": "MORE ABOUT COOKING APPLIANCES",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>The Range Hood Store is the online store for you if you have any remodeling, updating, or revamping needs. The Range Hood Store has the brands and selections to transform your entire kitchen at the press of a button. Select from our trusted brands, including Forno, Forte, and ZLINE Kitchen and Bath. Whatever it may be that you need for your kitchen appliances, we have you covered with our collection of professional ranges, microwaves, cooktops, and wall ovens. </p><p>If you are looking for a gas range, check out <a href=\"https://therangehoodstore.com/a/blog/our-picks-for-the-best-gas-range\"><span style=\"text-decoration:underline\">Our Picks For The Best Gas Range</span></a> blog to take the first step toward your dreams. In addition, we offer finishes in stainless steel, matte, gloss, black stainless, and ZLINE's Exclusive Autograph Edition and DuraSnow. Want to add even more wow to your kitchen? Shop our kitchen accessories that include range doors, brass burners, and even samples of our ranges to ensure you get what you want. Choose The Range Hood Store for all your cooking needs. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1635446732a6e60e80": {
+      "type": "feature_columns",
+      "blocks": {
+        "1635446732a6e60e80-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1635446732a6e60e80-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Fast & Free Shipping*",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1635446732a6e60e80-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1635446732a6e60e80-0",
+        "1635446732a6e60e80-1",
+        "1635446732a6e60e80-2"
+      ],
+      "settings": {
+        "title": "<h3>WHY SHOP TRHS?</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1630605603eec75d50": {
+      "type": "banner",
+      "blocks": {
+        "1630605603eec75d50-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_ZLINE_Gas_Range_Review_Blog.jpg",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/zline-gas-range-review",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "ZLINE Gas Range Review",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        },
+        "1630605603eec75d50-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Forno_Range_Spotlight_Blog.jpg",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/forno-range-spotlight",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "Forno Range Spotlight",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        }
+      },
+      "block_order": [
+        "1630605603eec75d50-0",
+        "1630605603eec75d50-1"
+      ],
+      "settings": {
+        "title": "FEATURED COOKING APPLIANCE BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": true,
+        "use_shadow": true,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16354414596ddcb6de",
+    "163579890900c2e1df",
+    "1635788662f6dd2289",
+    "1648159162090275b8",
+    "163155264372e21412",
+    "1635441465598bea03",
+    "16505606100186525c",
+    "1635446732a6e60e80",
+    "1630605603eec75d50"
+  ]
+}

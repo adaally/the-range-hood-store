@@ -1,0 +1,49 @@
+<div class="evm_lookbook_container">
+  
+{{section.settings.evm_weg}}
+
+
+
+</div>
+<style>
+
+  .evm-lookbook-wraper{padding-top:{{section.settings.top_offset}}px;}
+
+</style>
+
+
+{% schema %}
+  {
+    "name": "EVM LookBook",
+	"class":"evm-lookbook-wraper",
+    "settings": [
+		{"type":"html",
+		"id":"evm_weg",
+		"label":"Html block"
+},
+{
+  "type": "range",
+  "id": "top_offset",
+  "min": 10,
+  "max": 100,
+  "step": 10,
+  "unit": "px",
+  "label": "Padding Top",
+"default": 30
+}
+  
+],
+"presets":[
+{
+	"name":"EVM Lookbook"
+
+}
+]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

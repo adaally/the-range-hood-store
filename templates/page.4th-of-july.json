@@ -1,0 +1,801 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "164497490096fe85f4": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1> SHOP 4TH OF JULY SALES <h1></h1>\n</h1>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1650557664daec311b": {
+      "type": "slideshow",
+      "blocks": {
+        "16505576642f7aaf8d-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--4th--Party-Ready--Banner--3000x1000.jpg",
+            "image_mb": "shopify://shop_images/TRHS--4th--Party-Ready--Banner--750x1100.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/summer-sales",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16505576642f7aaf8d-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16478766333a1b37fe": {
+      "type": "banner2",
+      "blocks": {
+        "164787663278e1f0f4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS-4th--Star--Spangled--Packages--560x630.jpg",
+            "url": "shopify://pages/kitchen-packages",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "164787663278e1f0f4-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS-4th--Cool--Down--ZLINE--Fridge--560x300.jpg",
+            "url": "shopify://collections/4th-of-july-refrigeration-sale",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "99e9d836-5eb5-4d8e-8375-bcdf291b3f80": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--4th--Spark--Lighting--560x300.jpg",
+            "url": "shopify://collections/4th-of-july-lighting-sale",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "164787663278e1f0f4-0",
+        "164787663278e1f0f4-1",
+        "99e9d836-5eb5-4d8e-8375-bcdf291b3f80"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "hoverz": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16552371346c8ab1ff": {
+      "type": "tab_collection",
+      "blocks": {
+        "aabacfd8-961d-43fb-9a8d-d9a972cf07d4": {
+          "type": "collection",
+          "settings": {
+            "title": "KITCHEN PACKAGES",
+            "collection": "kitchen-appliance-packages",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "165523713407ff3a63-0": {
+          "type": "collection",
+          "settings": {
+            "title": "REFRIGERATION",
+            "collection": "4th-of-july-refrigeration-sale",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "165523713407ff3a63-1": {
+          "type": "collection",
+          "settings": {
+            "title": "RANGES",
+            "collection": "4th-of-july-freestanding-range-sales",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "165523713407ff3a63-2": {
+          "type": "collection",
+          "settings": {
+            "title": "RANGE HOODS",
+            "collection": "4th-of-july-range-hood-sales",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "c5504ead-52e4-434f-8e50-b4fd4ed34e16": {
+          "type": "collection",
+          "settings": {
+            "title": "WALL OVENS",
+            "collection": "4th-of-july-wall-oven-sales",
+            "limit": 12,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "616fa9df-a9c5-460f-ad59-0ab442199f83": {
+          "type": "collection",
+          "settings": {
+            "title": "DISHWASHERS",
+            "collection": "4th-of-july-dishwasher-sales",
+            "limit": 12,
+            "space": 30,
+            "use_pagination": "none",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "187b8b74-3da3-4d2c-b67c-476493e155e0": {
+          "type": "collection",
+          "settings": {
+            "title": "MICROWAVES",
+            "collection": "4th-of-july-microwave-sales",
+            "limit": 12,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "680d2313-6dbe-4430-9f83-c51d32fe7e15": {
+          "type": "collection",
+          "settings": {
+            "title": "LIGHTING",
+            "collection": "4th-of-july-lighting-sale",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        }
+      },
+      "block_order": [
+        "aabacfd8-961d-43fb-9a8d-d9a972cf07d4",
+        "165523713407ff3a63-0",
+        "165523713407ff3a63-1",
+        "165523713407ff3a63-2",
+        "c5504ead-52e4-434f-8e50-b4fd4ed34e16",
+        "616fa9df-a9c5-460f-ad59-0ab442199f83",
+        "187b8b74-3da3-4d2c-b67c-476493e155e0",
+        "680d2313-6dbe-4430-9f83-c51d32fe7e15"
+      ],
+      "settings": {
+        "title": "<h4> SHOP 4TH OF JULY SALES</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164799265436aed629": {
+      "type": "slideshow",
+      "blocks": {
+        "1647992654d09b0632-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Banner--icons_3000x1000_0005b574-8ad7-4f85-a88f-bd1d11780da2.jpg",
+            "image_mb": "shopify://shop_images/TRHS--Banner--icons_750x1100_d8df3911-1276-4185-a874-e864f52be89c.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/kitchen-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1647992654d09b0632-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "165229009104058609": {
+      "type": "brand_list",
+      "blocks": {
+        "1652290091b8b14a55-5": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Ranges.jpg",
+            "url": "shopify://collections/freestanding-range-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-3": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Microwaves.jpg",
+            "url": "shopify://collections/microwave-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Range_Hoods.jpg",
+            "url": "shopify://collections/range-hood-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-2": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Kitchen_Faucets.jpg",
+            "url": "shopify://collections/kitchen-faucet-sales",
+            "open_link": "_blank"
+          }
+        },
+        "81fa41eb-bf2e-4c8a-bf49-991cf72464b7": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Shower_Systems.jpg",
+            "url": "shopify://collections/shower-system-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-0": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Bath_Faucets.jpg",
+            "url": "shopify://collections/bathroom-faucet-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-1": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Bath_Hardware.jpg",
+            "url": "shopify://collections/bathroom-hardware-sales",
+            "open_link": "_blank"
+          }
+        },
+        "462210ea-fea5-4604-bafc-11fb10095d25": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Sinks.jpg",
+            "url": "shopify://collections/kitchen-sink-sales",
+            "open_link": "_blank"
+          }
+        }
+      },
+      "block_order": [
+        "1652290091b8b14a55-5",
+        "1652290091b8b14a55-3",
+        "1652290091b8b14a55-4",
+        "1652290091b8b14a55-2",
+        "81fa41eb-bf2e-4c8a-bf49-991cf72464b7",
+        "1652290091b8b14a55-0",
+        "1652290091b8b14a55-1",
+        "462210ea-fea5-4604-bafc-11fb10095d25"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "brand_layout": "2",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "6",
+        "col_mb": "6",
+        "brand_hover": "0",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1645054838e80431de": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h4> SHOP ALL 4TH OF JULY SALES</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "VIEW ALL PRODUCTS",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "summer-sales",
+        "limit": 24,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 7,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16505601528a5a2f71": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h4> MORE ABOUT 4TH OF JULY SALES</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>Fourth of July appliance sales have arrived at The Range Hood Store! Have you begun your kitchen remodel or bath remodel? We have products that are affordable and on sale for up to 20% off. Shop ZLINE refrigerator models like the <a href=\"https://therangehoodstore.com/products/zline-36-in-22-5-cu-ft-built-in-french-door-refrigerator-with-ice-maker-in-fingerprint-resistant-stainless-steel\" target=\"_blank\" title=\"https://therangehoodstore.com/products/zline-36-in-22-5-cu-ft-built-in-french-door-refrigerator-with-ice-maker-in-fingerprint-resistant-stainless-steel\">RFM-36</a> and <a href=\"/products/zline-36-in-21-6-cu-ft-freestanding-french-door-refrigerator-with-water-and-ice-dispenser-in-fingerprint-resistant-stainless-steel-rfm-w-36\" target=\"_blank\" title=\"ZLINE 36 in. 21.6 cu. ft Freestanding French Door Refrigerator with Water and Ice Dispenser in Fingerprint Resistant Stainless Steel (RFM-W-36)\">RFM-W-36</a> for 10% off and starting as low as $3,599.95. Explore our sales on ranges and range hoods like ZLINE’s 48 inch dual fuel range (<a href=\"/products/48-in-professional-dual-fuel-range-stainless-steel\" target=\"_blank\" title=\"ZLINE 48 in. Professional Dual Fuel Range in Stainless Steel with Color Door Options (RA48)\">RA48</a>) and ZLINE’s 30 inch stainless steel range hood (<a href=\"/products/ke-wall-mount-range-hood\" target=\"_blank\" title=\"ZLINE Convertible Vent Wall Mount Range Hood in Stainless Steel (KE)\">KE-30</a>). For the first time shop ZLINE’s single and double wall ovens for 15% off (<a href=\"/products/zline-30-in-professional-double-wall-oven-with-finish-option\" target=\"_blank\" title=\"ZLINE 30 in. Professional Double Wall Oven with Self Clean and True Convection (AWD-30)\">AWD-30</a> & <a href=\"/products/zline-30-in-professional-single-wall-oven-in-stainless-steel-aws-30\" title=\"ZLINE 30 in. Professional Single Wall Oven with Self Clean and True Convection (AWS-30)\">AWS-30</a>), available in stainless steel, DuraSnow stainless steel, and black stainless!</p><p>Don’t forget to upgrade your bathroom with these amazing deals on bath faucets, shower faucets, bathtubs, bathroom vanities, bathroom hardware, bathroom vessel sinks, and more! Light up the room this 4th of July and take 5% off all Cal Lighting. Explore popular fixtures like pendant lighting, flush mount lighting, table lamps, and more! Save up to 20% off on popular brands like <a href=\"/collections/zline\" target=\"_blank\" title=\"ZLINE\">ZLINE Kitchen and Bath</a>, <a href=\"/collections/kubebath\" title=\"KubeBath\">KubeBath</a>, <a href=\"/collections/forno-appliance-sale\" title=\"Forno Appliance Sale\">Forno Appliances</a>, and <a href=\"/collections/cal-lighting\" title=\"Cal Lighting\">Cal Lighting</a> today. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "settings": {
+        "title": "WHY SHOP TRHS?",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/What_Is_An_Outdoor_Kitchen_And_What_To_Consider.webp",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/what-is-an-outdoor-kitchen-and-what-to-consider",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        },
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Why_we_suggest_buying_Kitchen_Packages.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/why-we-suggest-buying-kitchen-packages",
+            "open_link": "_blank",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "40235860-e871-4387-b2a0-a8f7d187fb68",
+        "1631124665f6ead3d4-0"
+      ],
+      "settings": {
+        "title": "<h4>FEATURED BLOGS </h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "ratio4_3",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "164497490096fe85f4",
+    "1650557664daec311b",
+    "16478766333a1b37fe",
+    "16552371346c8ab1ff",
+    "164799265436aed629",
+    "165229009104058609",
+    "1645054838e80431de",
+    "16505601528a5a2f71",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

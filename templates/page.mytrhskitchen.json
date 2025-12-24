@@ -1,0 +1,94 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "164917863417bf5001": {
+      "type": "slideshow",
+      "blocks": {
+        "16491786332abd85ec-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Weekly_HP_Banner_Look_3000x1000_7a31856e-043d-49d8-9946-66eca55feb4d.jpg",
+            "image_mb": "shopify://shop_images/TRHS_Weekly_HP_Banner_Look_750x1100_0ca47a35-2f4d-499a-a2ad-5266f055f466.jpg",
+            "image_description": "Explore here to Shop the Look. Use #MyTRHSHome to be featured",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16491786332abd85ec-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16517866996ac0db68": {
+      "type": "apps",
+      "blocks": {
+        "f6489bf7-68f7-4d32-9b6a-12dd514411ef": {
+          "type": "shopify://apps/em-lookbook-gallery/blocks/lookbook/7ac16e54-c211-48ae-bd9c-3d3d0413850e",
+          "settings": {
+            "lookbook_heading": "<h1 style=\"text-align: center;\">Shop Our Customer's Spaces</h1>",
+            "lookbook_embed_code": "<div id=\"evm-lookbook-8437\"></div>\n<script src=\"https://code.jquery.com/jquery-2.2.4.min.js\"></script>\n<script src=\"https://apps.expertvillagemedia.com/shopify/evm-lookbook/embed.js\" data-shop-id=\"therangehoodstore-dev.myshopify.com\" data-gallery-id=\"8437\" type=\"text/javascript\"></script>"
+          }
+        }
+      },
+      "block_order": [
+        "f6489bf7-68f7-4d32-9b6a-12dd514411ef"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "new-page",
+    "164917863417bf5001",
+    "16517866996ac0db68"
+  ]
+}

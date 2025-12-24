@@ -1,0 +1,1195 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "164497490096fe85f4": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1>SHOP ALL SALES</h1>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1650557664daec311b": {
+      "type": "slideshow",
+      "blocks": {
+        "img_BXMWRc": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/trhs--winter--sale--3000x1000_7e5c80a3-3905-4c5e-b490-f270be7ce44b.jpg",
+            "image_mb": "shopify://shop_images/750x1100_1_26f0c356-652d-4baf-83ff-4a1aa476b72f.jpg",
+            "image_description": "Shop here for Holiday savings, up to 35% off.",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/holiday-savings",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "img_BXMWRc"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,0px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "ccef3bb2-ca35-4153-a518-c9d8351dd7ef": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "Shop Holiday Savings",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "holiday-savings",
+        "limit": 32,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 4.5,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "00b07191-5b76-416e-a238-c3e8eb5add7d": {
+      "type": "slideshow",
+      "blocks": {
+        "template--16010556899510__00b07191-5b76-416e-a238-c3e8eb5add7d-16832258427e532e14-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/new.jpg",
+            "image_mb": "shopify://shop_images/Artboard_1.png",
+            "image_description": "Affirm and The Range Hood Store logos: Learn more about 12-month financing options available from as low as 0% APR.\" to the image next to \"Flexible Payment Options",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/affirm",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "template--16010556899510__00b07191-5b76-416e-a238-c3e8eb5add7d-16832258427e532e14-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": "",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16478766333a1b37fe": {
+      "type": "banner2",
+      "blocks": {
+        "164787663278e1f0f4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Fall_social3_570x630_19866de1-6a73-4ba2-a2dd-a627e6d260f9.jpg",
+            "url": "shopify://products/30-in-professional-4-gas-burners-dual-fuel-range-stainless-steel-ra30",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "164787663278e1f0f4-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Fall_social2_570x300_ad2f8d74-d003-44e3-bab7-0cd2b670b5db.jpg",
+            "url": "shopify://collections/zline-autograph-edition-appliances-up-to-60-off",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "99e9d836-5eb5-4d8e-8375-bcdf291b3f80": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Fall_social4_570x300_0a8710a6-bc49-4815-b2d4-084080643060.jpg",
+            "url": "shopify://collections/handcrafted-range-hoods",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "164787663278e1f0f4-0",
+        "164787663278e1f0f4-1",
+        "99e9d836-5eb5-4d8e-8375-bcdf291b3f80"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "hoverz": true,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1647876866bf460ec4": {
+      "type": "feature_columns",
+      "blocks": {
+        "2a277d88-c920-4512-9f8a-e9e59820cfb6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_summer_zline_610x915_da6ae613-0e08-4bfe-bd3b-b28b3f577a92.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://pages/zline-kitchen-and-bath",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "da0f9381-32d9-4379-8688-55d845889816": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_lg_610x915_29f4cc03-e6fa-4204-a1e2-2c506443aa43.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://pages/lg-appliances",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "17c9cef2-d95b-4267-8c62-47f808701221": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_falmec_610x915_1d6b9ee1-a388-41ea-95a4-d8dea6eae761.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/falmec-appliances",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "f7be1722-a035-4fb5-a6c3-0a2f3069f5e0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_fotile_610x915_dee43ce1-456c-4f6f-a0b1-9428a5a8a8aa.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/fotile-appliances",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "e7937b32-0773-47b2-b47b-cf12794e76cc": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_panasonic_610x915_459c4d7d-1b29-4fa0-958b-d4aa8da9cee1.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/panasonic",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "eb33a62e-c1b3-4951-9ecf-3d13c349bf2e": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_galanz_610x915_3f0ce032-3220-4c62-ab02-b936a74a46b9.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/galanz",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1652d1df-807e-4cb2-abbf-0daf20168c4d": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_midea_610x915_20986398-1f79-437f-ae9f-f9890a2e671b.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/midea",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "8bbf70a1-b581-408b-aa2d-27fc2e392ebb": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_broan_nutone_610x915_2592ea3a-be15-4609-ac93-df1132ba6820.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/broan",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "2ca0d247-9d47-4dd9-8816-adcbd63910c1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_sharp_610x915_d04d62b1-5299-433f-94bb-804db9088b60.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/sharp-appliances",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16478768655930a50a-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_summer_forno_610x915_f774f205-998c-4fb4-84c4-946248d253fd.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://pages/forno",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "8c65deaa-65fe-4475-a6cc-bed7e303b108": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_faber_610x915_e954d8ff-bc6e-4265-a85e-faf08b8623c4.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "b8f368fb-170d-42ce-bf7f-f99e8cfdeac0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_cavavin_610x915_9e205511-66a3-492d-bb67-65ab93b9ff23.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/cavavin",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16478768655930a50a-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_summer_summit_610x915_a852692a-68c4-48b5-aa96-56133838094a.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/summit-appliance",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "3cde2a1f-fc4c-45df-b32e-69bf7857f35a": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_summer_kingston_610x915_109dc451-01e9-4ba0-9e67-d154e9494a69.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/kingston-brass",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "4c8a3cf7-614a-4de2-b8b0-785196199684": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_summer_kubebath_610x915_040c6bdc-323e-4ac9-9ec2-baf03c86e467.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/kubebath",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1b475b30-2ca6-48ab-92f7-a4687dd37182": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_summer_premier_610x915_785aad7a-e72f-47fe-a369-481e1dabb733.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/premier-copper-products",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "b094ad43-cafb-4ea6-ba7c-79122c96e2c0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_winter_cal_lighting_610x915_2de41deb-9133-4b45-a0fd-fd8977145929.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/cal-lighting",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "0d93e1b8-b2ce-4c53-9086-93bbfe9618b2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_summer_Ratio_610x915_c2459781-3d21-4523-8b55-b78ca11a3d2a.jpg",
+            "title": "",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/ratio-coffee-makers",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "2a277d88-c920-4512-9f8a-e9e59820cfb6",
+        "da0f9381-32d9-4379-8688-55d845889816",
+        "17c9cef2-d95b-4267-8c62-47f808701221",
+        "f7be1722-a035-4fb5-a6c3-0a2f3069f5e0",
+        "e7937b32-0773-47b2-b47b-cf12794e76cc",
+        "eb33a62e-c1b3-4951-9ecf-3d13c349bf2e",
+        "1652d1df-807e-4cb2-abbf-0daf20168c4d",
+        "8bbf70a1-b581-408b-aa2d-27fc2e392ebb",
+        "2ca0d247-9d47-4dd9-8816-adcbd63910c1",
+        "16478768655930a50a-0",
+        "8c65deaa-65fe-4475-a6cc-bed7e303b108",
+        "b8f368fb-170d-42ce-bf7f-f99e8cfdeac0",
+        "16478768655930a50a-2",
+        "3cde2a1f-fc4c-45df-b32e-69bf7857f35a",
+        "4c8a3cf7-614a-4de2-b8b0-785196199684",
+        "1b475b30-2ca6-48ab-92f7-a4687dd37182",
+        "b094ad43-cafb-4ea6-ba7c-79122c96e2c0",
+        "0d93e1b8-b2ce-4c53-9086-93bbfe9618b2"
+      ],
+      "settings": {
+        "title": "SHOP TOP-RATED BRANDS",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "2",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "6",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tl",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "75px,,75px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164799265436aed629": {
+      "type": "slideshow",
+      "blocks": {
+        "1647992654d09b0632-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_1_acf64fc9-ddb2-4d1a-9e44-8a59d91ddc88.jpg",
+            "image_mb": "shopify://shop_images/Artboard_2_bdf3d6f6-83ce-4e59-a3c1-5392146bd859.jpg",
+            "image_description": "Shop your dream kitchen and build your own bundle today. Save big on ranges, hoods, and more.",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/build-a-custom-kitchen-package",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1647992654d09b0632-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16449735261f7507f9": {
+      "type": "feature_columns2",
+      "blocks": {
+        "30c1e10b-f138-4e5c-8f90-1bc80b9cb5c6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/AWD-30--MWD-TK-30--RA48--white-and-wood-lifestyle_3_adf35313-9e43-495e-8545-de534aa85861.jpg",
+            "title": "KITCHEN PACKAGES",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/kitchen-appliance-packages",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "12"
+          }
+        },
+        "16449735267949ed1f-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--stainless--steel--range--RG36--china--kitchen--lifestyle_2.jpg",
+            "title": "RANGES",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/freestanding-range-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "12"
+          }
+        },
+        "a7839b44-370d-4e11-a050-a3e86775720a": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/MWO-OTR-30--APL-KF-BM--SAS-33--Dillions-House_1.jpg",
+            "title": "REFRIGERATORS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/refrigerator-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "12"
+          }
+        },
+        "16449735267949ed1f-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/ALP10UC-36---RA36---EDS-KF_4.jpg",
+            "title": "RANGE HOODS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/range-hood-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "12"
+          }
+        },
+        "16449735267949ed1f-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline-over-the-range-microwave-oven-in-stainless-steel-black-stainless-steel-mwo-otr-30-microwave-zline-kitchen-and-bath-139222.jpg",
+            "title": "MICROWAVES",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/microwave-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "12"
+          }
+        },
+        "113660a4-d57e-4c96-baa8-fa3aeee752bf": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--professional--black--stainless--gas--rangetop--RTB-BR-36--lifestyle_479062a3-0249-4818-b6fa-6a540a9384f1.jpg",
+            "title": "COOKTOPS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/10-off-cooktop-appliances",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "12"
+          }
+        },
+        "f0f49867-bbf7-4f1f-8646-b2d5da44217d": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--dishwasher--stainless--DWV-304-24--open--left--lifestyle_1.jpg",
+            "title": "DISHWASHERS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/dishwasher-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "12"
+          }
+        },
+        "653b9a72-296d-4159-99e7-b97a9b688bc2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/MWO-30--AWS-30--KF1-36--RCIND-36--Caroline--Hall--side.jpg",
+            "title": "WALL OVENS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/wall-oven-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "12"
+          }
+        }
+      },
+      "block_order": [
+        "30c1e10b-f138-4e5c-8f90-1bc80b9cb5c6",
+        "16449735267949ed1f-1",
+        "a7839b44-370d-4e11-a050-a3e86775720a",
+        "16449735267949ed1f-0",
+        "16449735267949ed1f-2",
+        "113660a4-d57e-4c96-baa8-fa3aeee752bf",
+        "f0f49867-bbf7-4f1f-8646-b2d5da44217d",
+        "653b9a72-296d-4159-99e7-b97a9b688bc2"
+      ],
+      "settings": {
+        "title": "<h2 class=\"h3\">KITCHEN SALES</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_12",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164505095854f4e7d1": {
+      "type": "feature_columns",
+      "blocks": {
+        "65c6526f-7e9c-4ed6-b449-99519e333434": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline-bliss-shower-system-bls-shs-shower-systems-zline-kitchen-and-bath-427131_4c8e6cfa-29cc-40d4-b660-b1dcea6ea82f.jpg",
+            "title": "SHOWER SYSTEMS",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/shower-systems",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "164505095875d3b218-0": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--professional--quartz--sink--SK-QVR-WM-16--lifestyle.jpg",
+            "title": "BATHROOM SINKS",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/zline-bathroom-sink-sale-35-off",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "164505095875d3b218-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline-crystal-bay-bath-faucet-cby-bf-faucets-zline-kitchen-and-bath-536769.jpg",
+            "title": "BATHROOM FAUCETS",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/zline-bath-faucet-sale-15-off",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "164505095875d3b218-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--bath--accessories--CBY-TRD-PG--CBY-HTH-PG--CBY-BF-PG--CBY-TP-PG--lifestyle_70fc2954-8a8d-46e8-bce7-72e962a1007f.jpg",
+            "title": "BATHROOM HARDWARE",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/bathroom-hardware-sales",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "594a1507-1bb0-497d-8ddf-b76f8a3bdeae": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Untitled_design_1_2a1f50c8-d8af-4602-ae23-7793dd8b5fbe.png",
+            "title": "BATHROOM VANITIES",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/bathroom-vanities-up-to",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "65c6526f-7e9c-4ed6-b449-99519e333434",
+        "164505095875d3b218-0",
+        "164505095875d3b218-1",
+        "164505095875d3b218-2",
+        "594a1507-1bb0-497d-8ddf-b76f8a3bdeae"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "BATH SALES",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_12",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "2",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "6",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1645054838e80431de": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h2 class=\"h3\">SHOP BEST SELLERS</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "VIEW ALL PRODUCTS",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "best-sellers",
+        "limit": 24,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 7,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16505601528a5a2f71": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"section-title\">MORE ABOUT SALES</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>Looking for savings on large kitchen appliances, bathroom plumbing fixtures, and range hood accessories, look no further than The Range Hood Store. If you are looking for a dishwasher, washer, dryer, refrigerator, range, range hood, or a new double oven, now is the perfect time to save money. We offer you the best quality appliances from brands you can trust with offers you cannot pass up. In addition, when you bundle appliances you save and receive free shipping with select brands. Want to customize your bundle? Call us today and bundle the appliances you want. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "<div class=\"h4 mg__0\">Extended Warranties</div>",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "<div class=\"h4 mg__0\">Free Shipping</div>",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "<div class=\"h4 mg__0\">Quality Customer Care</div>",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "settings": {
+        "title": "WHY SHOP TRHS?",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Why_We_Suggest_Buying_Kitch_61877f2d-cf48-4de2-b69f-c5b21826ee62.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/why-we-suggest-buying-kitchen-packages",
+            "open_link": "_blank",
+            "cat_design": "2",
+            "title": "Why We Suggest Buying Kitchen Appliance Packages",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        },
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_ZLINE_36_French_Door_Refrig_a2d8cdc9-0ecf-4348-8085-11005f9df6e4.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/zline-36-french-door-refrigerator-review",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "ZLINE 36'' French Door Refrigerator Review",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        }
+      },
+      "block_order": [
+        "1631124665f6ead3d4-0",
+        "40235860-e871-4387-b2a0-a8f7d187fb68"
+      ],
+      "settings": {
+        "title": "FEATURED BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": true,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 40,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "164497490096fe85f4",
+    "1650557664daec311b",
+    "ccef3bb2-ca35-4153-a518-c9d8351dd7ef",
+    "00b07191-5b76-416e-a238-c3e8eb5add7d",
+    "16478766333a1b37fe",
+    "1647876866bf460ec4",
+    "164799265436aed629",
+    "16449735261f7507f9",
+    "164505095854f4e7d1",
+    "1645054838e80431de",
+    "16505601528a5a2f71",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

@@ -1,0 +1,297 @@
+{% style %}
+  #shopify-section-{{ section.id }} {
+      margin-top: {{ section.settings.top_margin }}rem;
+      margin-bottom: {{ section.settings.bottom_margin }}rem;
+      padding-top: {{ section.settings.top_padding }}rem;
+      padding-bottom: {{ section.settings.bottom_padding }}rem;
+  }
+  #shopify-section-{{ section.id }} .cs-image-desktop {
+    display: block;
+  }
+  #shopify-section-{{ section.id }} .cs-image-mobile {
+    display: none;
+  }
+  @media screen and (max-width: 768px) {
+    #shopify-section-{{ section.id }} {
+        margin-top: {{ section.settings.top_margin | divided_by: 3 }}rem;
+        margin-bottom: {{ section.settings.bottom_margin | divided_by: 3 }}rem;
+        padding-top: {{ section.settings.top_padding | divided_by: 3 }}rem;
+        padding-bottom: {{ section.settings.bottom_padding | divided_by: 3 }}rem;
+    }
+  }
+{% endstyle %}
+
+<div class="cs-container">
+  <div class="wrap_title  des_title_3 sub_title_size_0">
+    {% if section.settings.heading != blank %}
+      <div class="section-title tc pr flex fl_center al_center fs__24 title_3">
+        <span class="mr__10 ml__10">{{ section.settings.heading }}</span>
+      </div>
+    {% endif %}
+    {% if section.settings.subheading != blank %}
+      <span class="dn tt_divider"><span></span><i class="dn clprfalse title_12 la-"></i><span></span></span
+      ><span class="section-subtitle db tc">{{ section.settings.subheading }}</span>
+    {% endif %}
+  </div>
+  <div class="cs-grid">
+    <div class="swiper mySwiper-{{ section.id }}">
+      <div class="swiper-wrapper">
+        
+        {% for block in section.blocks %}
+          <div class="swiper-slide">
+            <div class="cs-image">
+              {% if block.settings.link != blank %}
+                <a href="{{ block.settings.link }}">
+                  {{
+                    block.settings.image
+                    | image_url: width: 600
+                    | image_tag: widths: '540, 480, 360', loading: 'lazy'
+                  }}
+                </a>
+              {% else %}
+                {{ block.settings.image | image_url: width: 600 | image_tag: widths: '540, 480, 360', loading: 'lazy' }}
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+        
+        {% assign target_total_slides = 25 %}
+        {% assign items_needed = target_total_slides | minus: section.blocks.size %}
+        
+        {% if items_needed > 0 %}
+          
+          {% for i in (1..items_needed) %}
+            
+            {% assign block_index = i | minus: 1 %}
+            {% assign block_clone = section.blocks[block_index] %}
+
+            <div class="swiper-slide swiper-slide-dummy" aria-hidden="true">
+              <div class="cs-image">
+                {% if block_clone.settings.link != blank %}
+                  <a href="{{ block_clone.settings.link }}" tabindex="-1">
+                    {{
+                      block_clone.settings.image
+                      | image_url: width: 600
+                      | image_tag: widths: '540, 480, 360', loading: 'lazy'
+                    }}
+                  </a>
+                {% else %}
+                  {{ block_clone.settings.image | image_url: width: 600 | image_tag: widths: '540, 480, 360', loading: 'lazy' }}
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        {% endif %}
+
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+</div>
+<script>
+  function updateAriaLabel(swiperLogo) {
+    const total = swiperLogo.slides.length;
+    setTimeout(() => {
+      swiperLogo.slides.forEach((slide, index) => {
+        slide.setAttribute('aria-label', `Slide ${index + 1} of ${total}`);
+      });
+    }, 400);
+  }
+
+  function updatePaginationAria(swiperLogo) {
+    const pagination = swiperLogo.pagination?.el;
+    if (!pagination) return;
+
+    setTimeout(() => {
+      const bullets = pagination.querySelectorAll('.swiper-pagination-bullet');
+      const total = bullets.length;
+      bullets.forEach((bullet, index) => {
+        bullet.setAttribute('aria-label', `Slide ${index + 1} of ${total}`);
+        bullet.setAttribute('role', 'button');
+      });
+    });
+  }
+  function updateTabIndex(swiperLogo) {
+    // Enable only the visible ones
+    swiperLogo.slides.forEach((slide) => {
+      const active = slide.classList.contains('swiper-slide-visible');
+      slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+      const link = slide.querySelector('a');
+      if (link) {
+        link.setAttribute('tabindex', active ? '0' : '-1');
+        link.setAttribute('aria-hidden', active ? 'false' : 'true');
+      }
+    });
+
+    // Force navigation buttons to be skipped
+    const prevBtn = swiperLogo.navigation?.prevEl;
+    const nextBtn = swiperLogo.navigation?.nextEl;
+    if (prevBtn) prevBtn.setAttribute('tabindex', '-1');
+    if (nextBtn) nextBtn.setAttribute('tabindex', '-1');
+  }
+
+  document.addEventListener('DOMContentLoaded', (event) => {
+    var csSwiperIContainer = document.querySelectorAll('.mySwiper-{{ section.id }}')[0];
+
+    var swiperLogo = new Swiper('.mySwiper-{{ section.id }}', {
+      init: false,
+      loop: true,
+      slidesPerView: 6,
+      slidesPerGroup: 6,
+      spaceBetween: 10,
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        320: {
+          slidesPerView: 1,
+          slidesPerGroup: 1,
+        },
+        540: {
+          slidesPerView: 2,
+          slidesPerGroup: 2,
+        },
+        768: {
+          slidesPerView: 3,
+          slidesPerGroup: 3,
+        },
+        820: {
+          slidesPerView: 5,
+          slidesPerGroup: 5,
+          draggable: true,
+        },
+      },
+      watchSlidesProgress: true,
+      watchSlidesVisibility: true,
+      on: {
+        init: function (swiper) {
+          updateAriaLabel(swiper);
+          updateTabIndex(swiper);
+          updatePaginationAria(swiper);
+        },
+        slideChange: function (swiper) {
+          updateTabIndex(swiper);
+          updatePaginationAria(swiper);
+        },
+      },
+    });
+
+    swiperLogo.on('init', function () {
+      csSwiperIContainer.style.display = 'flex';
+    });
+
+    swiperLogo.init();
+
+    document.addEventListener('shopify:section:load', function (event) {
+      swiperLogo.init();
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Custom Logo Slider",
+  "class": "cs-logo-slider",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "range",
+      "id": "slides_per_view",
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "label": "Slides Per View",
+      "default": 6
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading"
+    },
+    {
+      "type": "header",
+      "content": "Margins and Paddings"
+    },
+    {
+      "type": "range",
+      "id": "top_margin",
+      "label": "Top Margin",
+      "min": 0,
+      "max": 100,
+      "unit": "rem",
+      "step": 1,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "bottom_margin",
+      "label": "Bottom Margin",
+      "min": 0,
+      "max": 100,
+      "unit": "rem",
+      "step": 1,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "top_padding",
+      "label": "Top Padding",
+      "min": 0,
+      "max": 100,
+      "unit": "rem",
+      "step": 1,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "bottom_padding",
+      "label": "Bottom Padding",
+      "min": 0,
+      "max": 100,
+      "unit": "rem",
+      "step": 1,
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image Desktop"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Image Link"
+        },
+        {
+          "type": "checkbox",
+          "id": "open_link",
+          "label": "Open link in new tab",
+          "default": true
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Logo Slider"
+    }
+  ]
+}
+{% endschema %}

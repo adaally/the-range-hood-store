@@ -1,0 +1,257 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "1642183068e64692cb": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1>HOW CAN WE ASSIST YOU?</h1>",
+        "title_tag": "h2",
+        "sub_title": "<p class=\"h4 font-monserrat\">We're here to help. Reach out to us and we will do our best to get back to you as soon as possible!</p>",
+        "sub_font": "1",
+        "style_title": "title_2",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": "50px, 50px, 50px",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "165515286916227a04": {
+      "type": "feature_columns",
+      "blocks": {
+        "16551528691323a9f8-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "title": "Existing Customer",
+            "aria_description": "",
+            "show_image_class": true,
+            "text": "<p>Submit a case for service requests</p>",
+            "button_label": "Click Here",
+            "button_link": "shopify://pages/service",
+            "open_link": "_self",
+            "btn_style": "1"
+          }
+        },
+        "16551528691323a9f8-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "title": "New Customer",
+            "aria_description": "",
+            "show_image_class": true,
+            "text": "<p>Submit a case for sales questions</p>",
+            "button_label": "Click Here",
+            "button_link": "shopify://pages/sales-form",
+            "open_link": "_self",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "16551528691323a9f8-0",
+        "16551528691323a9f8-1"
+      ],
+      "settings": {
+        "title": "",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164218302980554253": {
+      "type": "feature_columns",
+      "blocks": {
+        "16421830290e9d156e-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Phone_c08ebc37-7eb7-4728-a14c-18efbbf98a0b.png",
+            "title": "Give Us a Call",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "<p>You can reach us at <a href=\"tel:18665280571\"><strong>1 (866) 528-0571</strong></a></p><p>Extension 1: New Customers</p><p>Extension 2: Existing Customers</p><p>Monday to Friday: 6:00am-4:00pm PST</p><p></p>",
+            "button_label": "Call Us Now",
+            "button_link": "tel:18665280571",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16421830290e9d156e-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/mail_9e826d29-bfca-4f15-8189-5033158ecf02.png",
+            "title": "Create a Case",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "<p></p><p>Email us with any questions or inquires and our product experts will follow up with you as quickly as possible!</p><p>Please include your order number so we can provide the best assistance possible.</p>",
+            "button_label": "Submit a Case Here",
+            "button_link": "https://therangehoodstore.com/pages/service",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16421830290e9d156e-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/About_Us_5f3e9cf9-d7f0-4680-b757-5dd28a9389ed.png",
+            "title": "Live Chat with Us",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "<p></p><p>Have a question about a product?<br/><br/> Click the \"Chat with an Expert\" in the lower right-hand corner of your browser screen. </p><p></p><p>Monday to Friday: 6:00am-4:00pm PST</p><p>Sunday: 9:00am-2:pm PST</p>",
+            "button_label": "Chat With Us",
+            "button_link": "https://chatting.page/gfilflltfx2rbffhqifljbct5a8neyo8",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "a7b62dad-c604-41a8-a53a-aad15e8ba3b7": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Consultationnew.png",
+            "title": "Book a Consultation",
+            "aria_description": "",
+            "show_image_class": false,
+            "text": "<p>Need help finding your perfect match? </p><p>We offer free over-the-phone one on one consultations to help you create the home of your dreams.</p><p>Appointments available Monday - Friday</p><p></p><p></p>",
+            "button_label": "Schedule a time",
+            "button_link": "https://appt.link/design-team-consultations/the-range-hood-store",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "16421830290e9d156e-0",
+        "16421830290e9d156e-1",
+        "16421830290e9d156e-2",
+        "a7b62dad-c604-41a8-a53a-aad15e8ba3b7"
+      ],
+      "settings": {
+        "title": "",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "#ffffff",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "febb6e01-0586-4c1a-991c-73e8bac32daf": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"h3\">Manufacturer's Contacts</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "45b88770-17fa-4116-9f48-6667023db498": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<table>\n<thead><tr>\n<th>\n<p><strong>Brand</strong></p>\n</th>\n<th>\n<p><strong>Phone</strong></p>\n</th>\n<th>\n<p><strong>Email</strong></p>\n</th>\n</tr></thead>\n<tbody>\n\n<tr>\n<td>\n<p>ZLINE Kitchen &amp; Bath</p>\n</td>\n<td>\n<p>1 (614) 777-5004</p>\n</td>\n<td>\n<p>contact@zlinekitchen.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Broan</p>\n</td>\n<td>\n<p>1 (800) 558-1711</p>\n</td>\n<td>\n<p><a href=\"https://www.broan-nutone.com/en-us/home/contact-us-form\">https://www.broan-nutone.com/en-us/home/contact-us-form</a></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Galanz</p>\n</td>\n<td>\n<p>1 (800) 562-0738</p>\n</td>\n<td>\n<p>customerservice@galanzamericas.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>LG</p>\n</td>\n<td>\n<p>1 (800) 243-0000</p>\n</td>\n<td>\n<p><a href=\"https://www.lg.com/us/support/email-appointment\">https://www.lg.com/us/support/email-appointment</a></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Midea</p>\n</td>\n<td>\n<p>1 (866) 646-4332</p>\n</td>\n<td>\n<p>customerserviceusa@midea.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Panasonic</p>\n</td>\n<td>\n<p>(866) 430-2566</p>\n</td>\n<td>\n<p><a href=\"https://panasonic.freshdesk.com/en/support/tickets/new?ticket_form=us_contact_us\">https://panasonic.freshdesk.com/en/support/tickets/new?ticket_form=us_contact_us</a></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sharp</p>\n</td>\n<td>\n<p>1 (866) 848-1144</p>\n</td>\n<td>\n<p><a href=\"https://getsupport.sharpusa.com/Contact-Us/Product-Support\">https://getsupport.sharpusa.com/Contact-Us/Product-Support</a></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Arteflame</p>\n</td>\n<td>\n<p>(929) 251-4111</p>\n</td>\n<td>\n<p>info@arteflame.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Cal Lighting</p>\n</td>\n<td>\n<p>(800) 321-6677</p>\n</td>\n<td>\n<p>sales@calighting.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Cavavin (PSB)</p>\n</td>\n<td>\n<p>(877) 430-5253</p>\n</td>\n<td>\n<p>service@pacificspecialtybrands.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Empava</p>\n</td>\n<td>\n<p>(888) 682-8882</p>\n</td>\n<td>\n<p><a href=\"mailto:support@empava.com\">support@empava.com</a></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Faber (PSB)</p>\n</td>\n<td>\n<p>(877) 430-5253</p>\n</td>\n<td>\n<p>service@pacificspecialtybrands.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Falmec (PSB)</p>\n</td>\n<td>\n<p>(877) 430-5253</p>\n</td>\n<td>\n<p>service@pacificspecialtybrands.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Forno</p>\n</td>\n<td>\n<p>1 (866) 231-8893</p>\n</td>\n<td>\n<p>info@forno.ca</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>FOTILE</p>\n</td>\n<td>\n<p>1 (888) 315-0366</p>\n</td>\n<td>\n<p>serviceusa@fotile.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Hauslane</p>\n</td>\n<td>\n<p>(888) 928-4880</p>\n</td>\n<td>\n<p>info@hauslane.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>JonArcher Designs</p>\n</td>\n<td>\n<p>No Phone Number Available</p>\n</td>\n<td>\n<p>jonarcherdesigns@yahoo.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Kingston Brass</p>\n</td>\n<td>\n<p>1 (877) 252-7277</p>\n</td>\n<td>\n<p>techsupport@kingstonbrass.com, warranty@kingstonbrass.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>KubeBath</p>\n</td>\n<td>\n<p>(877) 888-3842</p>\n</td>\n<td>\n<p>info@kubebath.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>MicroVisor</p>\n</td>\n<td>\n<p>(201) 388-4612</p>\n</td>\n<td>\n<p>customersupport@microvisorhood.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Premier Copper</p>\n</td>\n<td>\n<p>(602) 476-7332</p>\n</td>\n<td>\n<p><a href=\"https://www.premiercopperproducts.com/contact-us/\">https://www.premiercopperproducts.com/contact-us/</a></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Ratio</p>\n</td>\n<td>\n<p>(800) 261-9640</p>\n</td>\n<td>\n<p>hello@ratiocoffee.com</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Victory</p>\n</td>\n<td>\n<p>1-800-394-4020</p>\n</td>\n<td> support@victoryrangehoods.com</td>\n</tr>\n</tbody>\n</table>",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "1642183068e64692cb",
+    "165515286916227a04",
+    "164218302980554253",
+    "febb6e01-0586-4c1a-991c-73e8bac32daf",
+    "45b88770-17fa-4116-9f48-6667023db498"
+  ]
+}

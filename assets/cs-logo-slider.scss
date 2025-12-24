@@ -1,0 +1,72 @@
+.cs-logo-slider {
+    .cs-grid {
+        &:hover {
+            .swiper-button-next, .swiper-button-prev {
+                display: flex;
+            }
+        }
+    }
+    .cs-container {
+        max-width: 1400px;
+        padding: 0 2rem;
+        margin: 0 auto;
+    }    
+    img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    button {
+        min-height: unset;
+    }    
+    .swiper {
+        padding: 0 30px;
+        @media screen and (max-width: 999px) {
+            padding: 0 20px;
+        }
+        @media screen and (max-width: 768px) {
+            padding: 0;
+        }
+    }
+    .swiper {
+        display: none;
+    }
+    .swiper-button-next, .swiper-button-prev {
+        display: none;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 2px solid #3d1c1a;
+        transition: all 0.4s;
+        @media screen and (max-width: 820px) {
+            display: none !important;
+        }
+        &:after {
+            color: #3d1c1a;
+            font-size: 14px;
+        }
+        &:hover {
+            background: #3d1c1a;
+            &:after {
+                color: #fff;
+            }
+        }        
+    }
+    .swiper-pagination {
+        @media screen and (max-width: 820px) {
+            display: none;
+        }
+    }   
+    .swiper-pagination-bullet {
+        background: #fff;
+        border: 1px solid #3d1c1a;
+        width: 12px;
+        height: 12px;
+    }
+    .swiper-pagination-bullet-active {
+        background: #3d1c1a;
+    }
+    .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+        bottom: 10px;
+    }
+}

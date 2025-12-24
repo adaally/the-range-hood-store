@@ -1,0 +1,721 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "1650557664daec311b": {
+      "type": "slideshow",
+      "blocks": {
+        "16505576642f7aaf8d-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Anniversary-Sale_1_3000x1000_97528bce-e1c9-41da-a582-08c1d248a061.jpg",
+            "image_mb": "shopify://shop_images/TRHS_Anniversary-Sale_1_750x1100_a18b1399-bc83-4bb8-a67d-9a7ac93ccf88.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/fall-appliance-deals",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16505576642f7aaf8d-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164497490096fe85f4": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2> ZLINE <br>15-YEARS ANNIVERSARY SALE <h2></h2>\n</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16449735261f7507f9": {
+      "type": "feature_columns2",
+      "blocks": {
+        "30c1e10b-f138-4e5c-8f90-1bc80b9cb5c6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_Package_50OFF_800x1000_caa10d2d-e4bc-4edf-a619-53d25fc41505.jpg",
+            "title": "KITCHEN PACKAGES",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/kitchen-appliance-packages",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "16449735267949ed1f-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_RA_60OFF_800x1000_a550b269-ee5d-4586-875f-f0f3bf95c232.jpg",
+            "title": "RANGES",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/freestanding-range-sale-60-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "a7839b44-370d-4e11-a050-a3e86775720a": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_Range_Hoods.jpg",
+            "title": "REFRIGERATORS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/refrigerators-up-to-47-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "16449735267949ed1f-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_RH_60OFF_800x1000_09cf75bc-327f-4e21-b3c7-e3b75ad3d7e5.jpg",
+            "title": "RANGE HOODS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/range-hoods-sale-60-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "16449735267949ed1f-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_AWS_15OFF_800x1000_3ad69d37-60f1-4476-8f8d-ba11471135b4.jpg",
+            "title": "WALL OVENS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/wall-oven-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "d474fff9-2793-4b20-ac3f-333755b071d6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_RC_60OFF_800x1000_97d5fe45-5f14-43c3-b539-55bb36f43e3c.jpg",
+            "title": "COOKTOPS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/10-off-cooktop-appliances",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "653b9a72-296d-4159-99e7-b97a9b688bc2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_DW_15OFF_800x1000_e723fbca-ef4e-4394-ab98-1233cd1f30d7.jpg",
+            "title": "DISHWASHERS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/dishwasher-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "404e6fdd-56aa-4100-aedf-4f6eb7876b14": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_OTR_35OFF_800x1000_722a99ce-650a-41b2-affd-5b86c9ddc00b.jpg",
+            "title": "MICROWAVES",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/microwave-sale-35-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "113660a4-d57e-4c96-baa8-fa3aeee752bf": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_BF_60OFF_800x1000_0bd8565a-c83f-4167-809e-eaace7b2f918.jpg",
+            "title": "BATHROOM FAUCETS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/zline-bath-faucet-sale-15-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "f0f49867-bbf7-4f1f-8646-b2d5da44217d": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_BLS_60OFF_800x1000_e4962bb2-94f2-470b-a5b1-4bd57b8cc6f3.jpg",
+            "title": "SHOWER SYSTEMS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/shower-systems-sales",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "ea8e2d56-5cbc-41eb-b095-fb80f34b96b5": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_FPF_60OFF_800x1000_2c68cb03-bcc3-48ba-a3d0-15e0ae49787c.jpg",
+            "title": "POT FILLERS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/zline-pot-filler-sale-60-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "e0a6e671-398d-4433-b159-af2b4fd999ec": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_KF_60OFF_800x1000_084d9071-1b77-46d1-9e5e-23c87b0227d7.jpg",
+            "title": "KITCHEN FAUCETS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/zline-kitchen-faucet-sale-60-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "6761554c-d5d0-4062-9bd2-7c8a8d090478": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_SK_60OFF_800x1000_eb468014-bdb9-4b1b-a16f-187e2fd3f13d.jpg",
+            "title": "BATHROOM SINKS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/zline-bathroom-sink-sale-35-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "18b1ee6c-69a8-45dc-9cff-14b0c5bc26e2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_1_SRS_60OFF_800x1000_f39af4e1-35ee-4fa1-acd3-16cd498a278c.jpg",
+            "title": "KITCHEN SINKS",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/zline-kitchen-sink-sale-60-off",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "3",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        }
+      },
+      "block_order": [
+        "30c1e10b-f138-4e5c-8f90-1bc80b9cb5c6",
+        "16449735267949ed1f-1",
+        "a7839b44-370d-4e11-a050-a3e86775720a",
+        "16449735267949ed1f-0",
+        "16449735267949ed1f-2",
+        "d474fff9-2793-4b20-ac3f-333755b071d6",
+        "653b9a72-296d-4159-99e7-b97a9b688bc2",
+        "404e6fdd-56aa-4100-aedf-4f6eb7876b14",
+        "113660a4-d57e-4c96-baa8-fa3aeee752bf",
+        "f0f49867-bbf7-4f1f-8646-b2d5da44217d",
+        "ea8e2d56-5cbc-41eb-b095-fb80f34b96b5",
+        "e0a6e671-398d-4433-b159-af2b4fd999ec",
+        "6761554c-d5d0-4062-9bd2-7c8a8d090478",
+        "18b1ee6c-69a8-45dc-9cff-14b0c5bc26e2"
+      ],
+      "settings": {
+        "title": "<h4> CURRENT OFFERS<h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_12",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "pos_text": "default",
+        "space": 10,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1647876866bf460ec4": {
+      "type": "feature_columns",
+      "blocks": {
+        "2a277d88-c920-4512-9f8a-e9e59820cfb6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_2_RA30_1080x1080_8670976b-25cb-43e1-ab71-511371716530.jpg",
+            "title": "ZLINE 30\" Freestanding Dual Fuel Range (RA30)",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://products/30-in-professional-4-gas-burners-dual-fuel-range-stainless-steel-ra30",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16478768655930a50a-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_2_AWS30_1080x1080_c98c34e6-2ebe-40da-be77-945bf2bc050c.jpg",
+            "title": "ZLINE 30\" Black Stainless Single Wall Oven (AWS-30-BS)",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://products/zline-30-wall-oven-stainless-steel-aws-30",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "299d498f-af5a-405b-b1de-157198ada066": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_2_DW304_1080x1080_ed5c4f07-2f22-4742-bb90-8dbdf32f6947.jpg",
+            "title": "ZLINE 18\" Dishwasher in Stainless Steel (DW-304-18)",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://products/zline-18-compact-dishwasher-stainless-steel-dw-304-18",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "c802e84f-3328-413a-a698-e3eabdb432d3": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_2_GL14i_1080x1080_f16be91e-86b0-44ba-888b-2a6602fdcde2.jpg",
+            "title": "ZLINE 36\" Island Mount Range Hood in Stainless Steel (GL14i-36)",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://products/zline-designer-island-mount-range-hood-stainless-steel-glass-gl14i",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16478768655930a50a-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_2_KB30_1080x1080_af2c3512-ff3a-4686-953a-afb4857c72ee.jpg",
+            "title": "ZLINE 30\" Wall Mount Range Hood in Stainless Steel (KB-30)",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://products/zline-wall-mount-range-hood-stainless-steel-kb",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16478768655930a50a-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_2_RA36_1080x1080_37361c8b-ab0f-4328-abeb-f571ad8dd772.jpg",
+            "title": "ZLINE 36\" Dual Fuel Range in Stainless Steel (RA36)",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://products/zline-36-legacy-dual-fuel-range-stainless-steel-ra36",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "3cde2a1f-fc4c-45df-b32e-69bf7857f35a": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_2_RFM_1080x1080_10af78d5-8307-40a0-a150-16de5b8f5e2b.jpg",
+            "title": "ZLINE 36\" French Door Refrigerator (RFM-36)",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://products/zline-36-counter-depth-refrigerator-stainless-steel-rfm-36",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "4c8a3cf7-614a-4de2-b8b0-785196199684": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_Anniversary_Sale_Sliders_2_RTS36_1080x1080_de203c68-fcdf-444e-9369-d6019a643907.jpg",
+            "title": "ZLINE 36\" Gas Cooktop in DuraSnow Stainless Steel (RTS-36)",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://products/zline-36-legacy-gas-rangetop-satin-stainless-steel-rts-36",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "2a277d88-c920-4512-9f8a-e9e59820cfb6",
+        "16478768655930a50a-0",
+        "299d498f-af5a-405b-b1de-157198ada066",
+        "c802e84f-3328-413a-a698-e3eabdb432d3",
+        "16478768655930a50a-1",
+        "16478768655930a50a-2",
+        "3cde2a1f-fc4c-45df-b32e-69bf7857f35a",
+        "4c8a3cf7-614a-4de2-b8b0-785196199684"
+      ],
+      "settings": {
+        "title": "<h4> SHOP THE BEST PRICES</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_12",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "2",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "6",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 4,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164799265436aed629": {
+      "type": "slideshow",
+      "blocks": {
+        "1647992654d09b0632-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Banner--icons_3000x1000_0005b574-8ad7-4f85-a88f-bd1d11780da2.jpg",
+            "image_mb": "shopify://shop_images/TRHS--Banner--icons_750x1100_d8df3911-1276-4185-a874-e864f52be89c.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/kitchen-appliance-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1647992654d09b0632-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "settings": {
+        "title": "WHY SHOP TRHS?",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Square_15_d6e77934-afb9-4faa-b369-31d48c16addd.jpg",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/is-zline-a-good-brand",
+            "open_link": "_blank",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        },
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/zline-refrigerator-review.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/zline-36-french-door-refrigerator-review",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "1631124665f6ead3d4-0",
+        "40235860-e871-4387-b2a0-a8f7d187fb68"
+      ],
+      "settings": {
+        "title": "<h4>FEATURED BLOGS </h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "ratio4_3",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "1650557664daec311b",
+    "164497490096fe85f4",
+    "16449735261f7507f9",
+    "1647876866bf460ec4",
+    "164799265436aed629",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

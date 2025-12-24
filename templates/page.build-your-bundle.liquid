@@ -1,0 +1,234 @@
+{% comment %}
+Build Your Bundle page template.
+Assumes bundle-builder.css and bundle-builder.js are present in /assets.
+If your theme already includes these assets globally, you can remove the last two lines.
+{% endcomment %}
+
+<div class="bundle-builder">
+
+  <!-- HERO -->
+  <section class="bundle-hero">
+    <h1 class="bundle-title">Build Your ZLINE Kitchen Bundle</h1>
+    <p class="bundle-subtitle">
+      Choose from ZLINE's extensive selection of appliances including Ranges, Range Hoods, Refrigerators, Microwaves, Dishwashers, Cooktops, and Wall Ovens to build the perfect bundle for your kitchen.
+    </p>
+      <p class="bundle-subtitle">
+      All ZLINE Kitchen Appliance Bundles include free shipping.
+    </p>
+  </section>
+
+  <!-- PROGRESS STEPS -->
+  <div class="bundle-progress">
+    <div class="progress-step active" data-step="1">
+      <div class="step-number">1</div>
+      <div class="step-label">Select Appliances</div>
+    </div>
+    <div class="progress-connector"></div>
+    <div class="progress-step" data-step="2">
+      <div class="step-number">2</div>
+      <div class="step-label">Review &amp; Save</div>
+    </div>
+  </div>
+
+ <!-- STEP 1: SELECTION -->
+<div class="selection-container">
+
+  <!-- NEW: wrapper to place grid + summary side-by-side -->
+  <div class="selection-layout">
+
+    <!-- LEFT COLUMN: KITCHEN GRID -->
+    <div class="kitchen-grid">
+
+    <!-- Range - full width -->
+    <div class="appliance-slot" data-category="range">
+      <div class="appliance-icon">
+         <!-- you can replace with svg/icon if desired -->
+       </div>
+      <h3 class="slot-label">Range</h3>
+      <p>Select your ZLINE Range</p>
+      <button type="button" class="btn-add-appliance">Select Range</button>
+    </div>
+
+    <!-- Remaining appliances in 2-column layout -->
+    <div class="appliance-slot" data-category="range-hood">
+      <div class="appliance-icon"></div>
+      <h3 class="slot-label">Range Hood</h3>
+      <p>Choose a Range Hood</p>
+      <button type="button" class="btn-add-appliance">Select Range Hood</button>
+    </div>
+
+    <div class="appliance-slot" data-category="refrigerator">
+      <div class="appliance-icon"></div>
+      <h3 class="slot-label">Refrigerator</h3>
+      <p>Select your Refrigerator</p>
+      <button type="button" class="btn-add-appliance">Select Refrigerator</button>
+     </div>
+
+    <div class="appliance-slot" data-category="microwave">
+      <div class="appliance-icon"></div>
+      <h3 class="slot-label">Microwave</h3>
+       <p>Add a Microwave</p>
+       <button type="button" class="btn-add-appliance">Select Microwave</button>
+     </div>
+
+     <div class="appliance-slot" data-category="dishwasher">
+      <div class="appliance-icon"></div>
+      <h3 class="slot-label">Dishwasher</h3>
+      <p>Add a Dishwasher</p>
+      <button type="button" class="btn-add-appliance">Select Dishwasher</button>
+     </div>
+
+    <div class="appliance-slot" data-category="cooktop">
+      <div class="appliance-icon"></div>
+      <h3 class="slot-label">Cooktop</h3>
+      <p>Add a Cooktop</p>
+       <button type="button" class="btn-add-appliance">Select Cooktop</button>
+    </div>
+
+    <div class="appliance-slot" data-category="wall-oven">
+       <div class="appliance-icon"></div>
+       <h3 class="slot-label">Wall Oven</h3>
+       <p>Add a Wall Oven</p>
+       <button type="button" class="btn-add-appliance">Select Wall Oven</button>
+     </div>
+
+  </div><!-- /.kitchen-grid -->
+
+  <!-- RIGHT COLUMN: BUNDLE SUMMARY -->
+  <aside class="bundle-summary">
+    <h3>Your Bundle</h3>
+
+    <div id="bundleItems" class="selected-items">
+      <div class="empty-state">
+       </div>
+     </div>
+
+    <div class="bundle-total">
+       <div class="total-row">
+        <span>Subtotal</span>
+         <span id="subtotal">$0.00</span>
+       </div>
+       <div class="total-row discount">
+         <span>Bundle Discount (<span id="discountPercent">0</span>%)</span>
+         <span id="discountAmount">-$0.00</span>
+       </div>
+       <div class="total-row total">
+        <span>Bundle Total</span>
+        <span id="finalTotal">$0.00</span>
+       </div>
+    </div>
+
+    <div class="bundle-actions" style="margin-top:20px;">
+      <button id="reviewBtn" class="btn-primary" disabled>
+         Review Bundle
+       </button>
+     </div>
+
+     <div class="bundle-tiers" style="margin-top:20px;font-size:13px;color:#ffffff;">
+      <div class="discount-tier" data-items="2">2 items – 5% off </div>
+      <div class="discount-tier" data-items="3">3–4 items – 7% off </div>
+       <div class="discount-tier" data-items="5">5+ items – 10% off </div>
+     </div>
+  </aside>
+
+  </div><!-- /.selection-layout -->
+
+</div><!-- /.selection-container -->
+
+  <!-- STEP 2: REVIEW -->
+  <div class="review-container" style="display:none;">
+
+    <div class="review-items">
+      <h3>Review Your Bundle</h3>
+      <div id="reviewGrid"></div>
+    </div>
+
+    <aside class="review-sidebar">
+      <div class="review-summary">
+        <h3>Bundle Summary</h3>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="reviewSubtotal">$0.00</span>
+        </div>
+        <div class="summary-row discount">
+          <span>Discount (<span id="reviewDiscountPercent">0</span>%)</span>
+          <span id="reviewDiscountAmount">-$0.00</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <span id="reviewTotal">$0.00</span>
+        </div>
+      </div>
+
+
+      <div class="checkout-actions" style="margin-top:15px;">
+        <button id="addToCartBtn" class="btn-primary btn-add-cart">
+          Add Bundle to Cart
+        </button>
+        <button id="backBtn" type="button" class="btn-secondary">
+          Back to Selection
+        </button>
+      </div>
+    </aside>
+
+  </div><!-- /.review-container -->
+
+
+  <!-- PRODUCT MODAL -->
+  <div id="productModal" class="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">Select Product</h3>
+        <button type="button" id="modalClose" class="modal-close">×</button>
+      </div>
+      <div class="modal-body">
+
+        <!-- Search -->
+        <div class="filter-group" style="flex: 1 1 100%;">
+        <label for="productSearch">Search</label>
+        <input
+          type="text"
+          id="productSearch"
+          placeholder="Search by name or SKU"
+          autocomplete="off"
+         />
+        </div>
+
+        <!-- Filters -->
+        <div id="filters" class="product-filters"></div>
+
+        <!-- Loading -->
+        <div id="loadingIndicator" class="loading" style="display:none;">
+          Loading products
+        </div>
+
+        <!-- Products grid -->
+        <div id="productsGrid" class="product-grid"></div>
+      </div>
+    </div>
+  </div><!-- /#productModal -->
+
+</div><!-- /.bundle-builder -->
+
+<div id="floatingDiscount" class="floating-discount" style="display:none;">
+  <div class="floating-row">
+    <span class="floating-label">Subtotal:</span>
+    <span class="floating-value" id="floatingSubtotal">$0.00</span>
+  </div>
+
+  <div class="floating-row floating-savings">
+    <span class="floating-label">Savings:</span>
+    <span class="floating-value" id="floatingSavings">-$0.00</span>
+  </div>
+
+  <div class="floating-row floating-total">
+    <span class="floating-label">Bundle Total:</span>
+    <span class="floating-value" id="floatingTotal">$0.00</span>
+  </div>
+</div>
+
+
+{{ 'bundle-builder.css' | asset_url | stylesheet_tag }}
+{{ 'bundle-builder.js' | asset_url | script_tag }}

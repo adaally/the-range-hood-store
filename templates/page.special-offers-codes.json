@@ -1,0 +1,36 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16609325108925cbfc": {
+      "type": "custom_html",
+      "custom_css": [
+        "a {font-weight: 600;}"
+      ],
+      "settings": {
+        "code": "<h1 style=\"text-align: center;\">\n\t<span class=\"text-lowercase\">The Range Hood Store</span> Coupon Codes - Current Offers\n</h1>\n<p> </p>\n<p><span style=\"font-size: medium;\">\n\t\t</span></p><hr class=\"divider\">\n\t\t<h2 class=\"h3\">\n<span style=\"font-size: medium;\"><strong>Free Shipping on All ZLINE products!</strong></span>\n\t\t</h2>\n\t\t<ul>\n\t\t\t<li>ZLINE products ship for FREE on The Range Hood Store to anywhere in the U.S. excluding Hawaii and\n\t\t\t\tAlaska.  </li>\n\t\t</ul>\n\t\t<p><br><a href=\"https://therangehoodstore.com/pages/zline-kitchen-and-bath\"><strong>Shop ZLINE <span aria-hidden=\"true\">&gt;&gt;</span></strong></a></p>\n\t\t<hr class=\"divider\">\n\t\t<div class=\"smidgen\" data-key=\"EWS/current-offers\">\n\t\t\t<p>Here at The Range Hood Store, we strive to provide our customers with the best selection of home\n\t\t\t\tappliances at the best prices. However, we realize that it can be expensive when renovating your home,\n\t\t\t\tand our potential customers are looking for the best deals they can find, that’s why this page has the\n\t\t\t\tfull selection of TRHS coupon codes, deals, and offers - straight from the source. As deals come and go,\n\t\t\t\tand we’re able to offer your amazing appliances at great prices, all active TRHS coupon codes will be\n\t\t\t\tlisted right here, so keep an eye out, as these offers don’t last forever!</p>\n\t\t\t<div style=\"font-weight: 600;\">Current Affirm Offers</div>\n\t\t\t<ul>\n\t\t\t\t<li>Make <strong>easy monthly payments</strong> over 3, 6, or 12 months on any order. Qualify using\n\t\t\t\t\t\tthe “Prequalify now” link on Product Pages or in the Shopping Cart.<strong>  </strong>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t\t<hr>\n\t\t\t<h2 class=\"h3\"><strong>Military &amp; First Responder Discounts</strong></h2>\n\t\t\t<ul>\n\t\t\t\t<li>Save up to 10% off select full-price items when you apply to the TRHS Military &amp; First Responder\n\t\t\t\t\tProgram</li>\n\t\t\t\t<li>Send in proof of service or employment to <a href=\"mailto:sales@therangehoodstore.com\">sales@therangehoodstore.com</a> </li>\n\t\t\t\t<li>See if you are eligible to apply for <a href=\"https://therangehoodstore.com/pages/military-veterans-first-responder-discounts\">Military &amp; First Responder Discounts</a>\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t\t<h2 class=\"h3\">\n\t\t\t\t<br><strong>Special Offers for Builders, Contractors, &amp; Designers</strong>\n\t\t\t</h2>\n\t\t\t<ul>\n\t\t\t\t<li>Apply to our Pro Program for up to 10% off our entire store!</li>\n\t\t\t\t<li>Benefits of joining:\n\t\t\t\t\t<ul>\n\t\t\t\t\t\t<li>Dedicated Account Manager</li>\n\t\t\t\t\t\t<li>Special Pricing &amp; Offers</li>\n\t\t\t\t\t\t<li>Exclusive Website &amp; Content Access</li>\n\t\t\t\t\t</ul>\n\t\t\t\t</li>\n\t\t\t\t<li>Think you're eligible? Apply for the <a href=\"https://therangehoodstore.com/pages/pro-program-registration\">Pro Program</a>\n\t\t\t</li>\n</ul>\n\t\t\t<p> </p>\n\t\t</div>\n\t<p></p>",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16609325108925cbfc"
+  ]
+}

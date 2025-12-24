@@ -1,0 +1,515 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "ca822b79-4cb1-4098-9d09-2df27f3c1629": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1 class=\"h2\">ZLINE'S AUTOGRAPH EDITION KITCHEN PACKAGES</h1>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "4aee3b0f-c863-4803-b630-e1911a38ddc8": {
+      "type": "slideshow",
+      "blocks": {
+        "template--16058533183670__4aee3b0f-c863-4803-b630-e1911a38ddc8-1685640282694ba446-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/trhs--ae--kp--3000x1000.jpg",
+            "image_mb": "shopify://shop_images/trhs--ae--kp--750x1100.jpg",
+            "image_description": "Shop here to bring luxury to your kitchen with Zline autograph edition.",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/autograph-edition-kitchen-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "template--16058533183670__4aee3b0f-c863-4803-b630-e1911a38ddc8-1685640282694ba446-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "be374006-8dfe-4642-a11c-53ef26b79eea": {
+      "type": "feature_columns",
+      "blocks": {
+        "template--16010555556022__be374006-8dfe-4642-a11c-53ef26b79eea-16790100458b0547a6-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--professional--stainless--steel--dual-fuel--RTZ-36-G--knob-detail.jpg",
+            "title": "GOLD",
+            "text": "<h6>Discover ZLINE's motto <em>Attainable Luxury </em>with a finish that commands the attention of any guest</h6>",
+            "button_label": "",
+            "button_link": "shopify://collections/gold-autograph-edition",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "template--16010555556022__be374006-8dfe-4642-a11c-53ef26b79eea-16790100458b0547a6-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--professional--stainless--steel--dual--fuel--range--RAZ-36-CB--detail--knobs-2_dc9fbdab-621a-493b-95af-189c0d54611c.jpg",
+            "title": "CHAMPAGNE BRONZE",
+            "text": "<h6>Bring your kitchen to life with tones of bronze to match with ZLINE's Italian brass burners covered by a limited lifetime warranty</h6>",
+            "button_label": "",
+            "button_link": "shopify://collections/champagne-bronze-autograph-edition",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "template--16010555556022__be374006-8dfe-4642-a11c-53ef26b79eea-16790100458b0547a6-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline--stainless--steel--range--RAZ-36-MB--knobs--detail_c78bc37d-5e89-46ba-ad2f-8c3819a854c1.jpg",
+            "title": "MATTE BLACK",
+            "text": "<h6>The perfect accent piece for black cabinetry and dark kitchens, easy to clean, and looks timeless</h6>",
+            "button_label": "",
+            "button_link": "shopify://collections/matte-black-autograph-edition",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "template--16010555556022__be374006-8dfe-4642-a11c-53ef26b79eea-16790100458b0547a6-0",
+        "template--16010555556022__be374006-8dfe-4642-a11c-53ef26b79eea-16790100458b0547a6-1",
+        "template--16010555556022__be374006-8dfe-4642-a11c-53ef26b79eea-16790100458b0547a6-2"
+      ],
+      "settings": {
+        "title": "",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tl",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16430704572f745534": {
+      "type": "tab_collection_owl",
+      "blocks": {
+        "1643070457724216e0-0": {
+          "type": "collection",
+          "settings": {
+            "title": "2-Piece Autograph Edition Packages",
+            "collection": "2-piece-autograph-edition-zline-kitchen-appliance-packages",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 6.5,
+            "au_hover": true,
+            "button": true,
+            "btn_vi": "1",
+            "btn_owl": "1",
+            "btn_color": "0",
+            "dot": false,
+            "dot_owl": "1",
+            "dot_color": "1"
+          }
+        },
+        "1643070457724216e0-1": {
+          "type": "collection",
+          "settings": {
+            "title": "3-Piece Autograph Edition Packages",
+            "collection": "3-piece-autograph-edition-zline-kitchen-appliance-packages",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 6.5,
+            "au_hover": true,
+            "button": true,
+            "btn_vi": "1",
+            "btn_owl": "1",
+            "btn_color": "0",
+            "dot": false,
+            "dot_owl": "1",
+            "dot_color": "1"
+          }
+        },
+        "cc0b7ffe-464e-45e4-828b-aad77fb8cdf5": {
+          "type": "collection",
+          "settings": {
+            "title": "4-Piece Autograph Edition Packages",
+            "collection": "4-piece-autograph-edition-packages",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 6.5,
+            "au_hover": true,
+            "button": true,
+            "btn_vi": "1",
+            "btn_owl": "1",
+            "btn_color": "0",
+            "dot": false,
+            "dot_owl": "1",
+            "dot_color": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1643070457724216e0-0",
+        "1643070457724216e0-1",
+        "cc0b7ffe-464e-45e4-828b-aad77fb8cdf5"
+      ],
+      "settings": {
+        "title": "<h2 class=\"h5\">AUTOGRAPH EDITION BUNDLE SIZES</h2>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16481603293354c03b": {
+      "type": "slideshow",
+      "blocks": {
+        "16481603281d1c935e-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Affirm--Banners--3000x300_635752c7-dbef-41bb-9b83-2769cbb99ba7.png",
+            "image_mb": "shopify://shop_images/TRHS--Affirm--Banners--750x570_2fd6274e-77e5-455d-a4d6-3a09aea3e4d3.png",
+            "image_description": "",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/affirm",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16481603281d1c935e-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "2a81425f-abb4-4257-a718-50883b29f5a4": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h2 class=\"h3\">Shop All Autograph Edition Packages</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "autograph-edition-kitchen-packages",
+        "limit": 28,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 4,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "2",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16500557645a3a5029": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"h5\">MORE ABOUT AUTOGRAPH EDITION</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>The Range Hood Store offers the ZLINE Autograph Edition ranges, range hoods, cooktops, microwaves, refrigeration & dishwashers in champagne bronze, gold, and matte black. Inspired by the elegance of Lake Tahoe, USA, ZLINE's Autograph Edition appliances provide an elevated luxury experience. The brass burners have an industry-first lifetime warranty, and each product will ship out the next day when in stock. Choosing a ZLINE Autograph Edition kitchen appliance means you've selected high performance, professional quality, and energy-conscious products. Find the best prices on ZLINE Autograph Edition at The Range Hood Store! Need some inspiration? Read our <a href=\"https://therangehoodstore.com/a/blog/zline-autograph-edition-collection-review\" title=\"https://therangehoodstore.com/a/blog/zline-autograph-edition-collection-review\">ZLINE Autograph Edition Collection Review</a>.</p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163356683988c1e22a": {
+      "type": "feature_columns",
+      "blocks": {
+        "163356683988c1e22a-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/ZLINE_Autograph_Edition_Review_B.jpg",
+            "title": "ZLINE Autograph Edition Collection Review",
+            "text": "<p>    </p>",
+            "button_label": "Read Here",
+            "button_link": "https://therangehoodstore.com/a/blog/zline-autograph-edition-collection-review",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "163356683988c1e22a-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/ZLINE_Autograph_Edition_vs_Kucht_657e4c7c-0340-4ad0-bc3e-b231176760a7.png",
+            "title": "ZINE Autograph Edition vs Kucht Elegant Series",
+            "text": "<p>  </p>",
+            "button_label": "Read Here",
+            "button_link": "https://therangehoodstore.com/a/blog/zline-autograph-edition-vs-kucht-elegant-series",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "163356683988c1e22a-0",
+        "163356683988c1e22a-1"
+      ],
+      "settings": {
+        "title": "<h2 class=\"h5\">FEATURED AUTOGRAPH EDITION BLOGS</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "ca822b79-4cb1-4098-9d09-2df27f3c1629",
+    "4aee3b0f-c863-4803-b630-e1911a38ddc8",
+    "be374006-8dfe-4642-a11c-53ef26b79eea",
+    "16430704572f745534",
+    "16481603293354c03b",
+    "2a81425f-abb4-4257-a718-50883b29f5a4",
+    "16500557645a3a5029",
+    "163356683988c1e22a"
+  ]
+}

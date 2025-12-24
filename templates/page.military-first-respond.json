@@ -1,0 +1,114 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "165047026157e6b936": {
+      "type": "slideshow",
+      "blocks": {
+        "16504702612dda7c09-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Military_Discount_3000x1000_f825a96d-35ef-4103-b5ec-62f89cd670ce.jpg",
+            "image_mb": "shopify://shop_images/TRHS_Military_Discount_750x1100_b855dd02-5677-4c74-a2c1-4e351bb4888f.jpg",
+            "image_description": "Special Offers For Veterans, Military, & First Responders.",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16504702612dda7c09-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16504704357a8f3d24": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1 class=\"h3\">TRHS MILITARY & FIRST RESPONDER PROGRAM</h1>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tl",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1657230138a0ed1fe8": {
+      "type": "custom_html",
+      "custom_css": [
+        "a {font-weight: 600;}"
+      ],
+      "settings": {
+        "code": "<h2 class=\"h3\">Are You a Member of the Military, Veteran, or First Responder?</h2>\n<p>At The Range Hood Store, we want to honor those who have risked their lives to serve our country. Your commitment to our freedom and safety deserves thanks and appreciation. Let a member of our team assist you with your order to get you the best deal possible.</p>\n<h2 class=\"h3\">Who Qualifies?</h2>\n<ul>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Current members of the Air Force, Army, Coast Guard, Marine Corps, Navy, or Space Force</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Veterans of the Air Force, Army, Coast Guard, Marine Corps, Navy, or Space Force</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Current or past firefighters, law enforcement, medical personnel, or other similar first responders.</li>\n</ul>\n<h2 class=\"h3\">How Do I Apply?</h2>\n<ul>\n<li>All you have to do is provide proof of service or employment to <a href=\"mailto:sales@therangehoodstore.com\" style=\"text-decoration: underline;\">sales@therangehoodstore.com</a>\n</li>\n</ul>\n<p> </p>\n<h3 style=\"font-size: 14.5px; margin-bottom: 1.3em; letter-spacing: 0; font-weight: 600\">Contact:</h3>\n<p><strong>Phone: </strong><a href=\"tel:18665280571\"><strong style=\"text-decoration: underline;\">(866) 528-0571, Ext. 1</strong></a></p>\n<p><strong>Email: <a href=\"mailto:sales@therangehoodstore.com\" style=\"text-decoration: underline;\">sales@therangehoodstore.com</a></strong></p>",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "165047026157e6b936",
+    "16504704357a8f3d24",
+    "1657230138a0ed1fe8"
+  ]
+}

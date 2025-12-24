@@ -1,0 +1,324 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16336257548f1c2597": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2> Shop Wall Ovens  <h1></h1>\n</h2>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "50px,175px,10px,175px,",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1660689566b9125883": {
+      "type": "feature_columns",
+      "blocks": {
+        "16606895666b32bb46-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Untitleddesign_23_c51578ef-e431.png",
+            "title": "",
+            "text": "",
+            "button_label": "Single Wall Ovens",
+            "button_link": "shopify://collections/single-wall-ovens",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16606895666b32bb46-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/zline-30-in-professional-double.png",
+            "title": "",
+            "text": "",
+            "button_label": "Double Wall Ovens",
+            "button_link": "shopify://collections/double-wall-ovens",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "16606895666b32bb46-0",
+        "16606895666b32bb46-1"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16358091677e3e9e27": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h3>SHOP ALL WALL OVENS</h3>",
+        "sub_title": "",
+        "sub_font": "1",
+        "btn_title": "View All Wall Ovens",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "wall-ovens",
+        "limit": 24,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 7,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "165005866057f22da6": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h4>MORE ABOUT WALL OVENS</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>The Range Hood Store offers the best selection of single and double-wall ovens from the top-rated brand ZLINE Kitchen and Bath. With their built-in style, they fit perfectly within any kitchen design. Not only is the style seamless, but it is eye-level, removing the need to bend or kneel while cooking. At The Range Hood Store, wall ovens come in three finishes, stainless steel, ZLINE's fingerprint and scratch-resistant DuraSnow, and black stainless steel. Achieve optimal results with several standard and convection cooking modes, including standard bake; standard broil, convection bake, convection roast, and convection broil. Find the best deals on the best single and double wall ovens at The Range Hood Store or read our blog to find out <a href=\"https://therangehoodstore.com/a/blog/why-you-should-own-a-wall-oven\"><span style=\"text-decoration:underline\">Why You Should Own A Wall Oven.</span></a></p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1635810491f1e92fb7": {
+      "type": "feature_columns2",
+      "blocks": {
+        "1635810491f1e92fb7-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.<br/></p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "4",
+            "col_pr_tb": "4",
+            "col_pr_mb": "12"
+          }
+        },
+        "1635810491f1e92fb7-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Fast & Free Shipping*",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "4",
+            "col_pr_tb": "4",
+            "col_pr_mb": "12"
+          }
+        },
+        "1635810491f1e92fb7-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "4",
+            "col_pr_tb": "4",
+            "col_pr_mb": "12"
+          }
+        }
+      },
+      "block_order": [
+        "1635810491f1e92fb7-0",
+        "1635810491f1e92fb7-1",
+        "1635810491f1e92fb7-2"
+      ],
+      "settings": {
+        "title": "<h4> WHY SHOP TRHS? <h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1630454286f05d9267": {
+      "type": "feature_columns2",
+      "blocks": {
+        "1630454286f05d9267-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Is_Empava_a_Good_Brand_Blog_COVE_ac68b2c6-5d8d-4823-999c-ca48a3280e1f.png",
+            "title": "Is Empava a Good Brand?",
+            "text": "",
+            "button_label": "Read",
+            "button_link": "https://therangehoodstore.com/a/blog/is-empava-a-good-brand",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        },
+        "1630454286f05d9267-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRHS_What_is_a_Wall_Oven__Blog_C_fda6cb4a-4cd6-4683-b4ad-a008d6590556.png",
+            "title": "What is a Wall Oven?",
+            "text": "",
+            "button_label": "Read",
+            "button_link": "https://therangehoodstore.com/a/blog/what-is-a-wall-oven",
+            "open_link": "_blank",
+            "btn_style": "1",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12"
+          }
+        }
+      },
+      "block_order": [
+        "1630454286f05d9267-0",
+        "1630454286f05d9267-1"
+      ],
+      "settings": {
+        "title": "FEATURED WALL OVEN BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 18.5,
+        "fs_txt": 14,
+        "w_img": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16336257548f1c2597",
+    "1660689566b9125883",
+    "16358091677e3e9e27",
+    "165005866057f22da6",
+    "1635810491f1e92fb7",
+    "1630454286f05d9267"
+  ]
+}

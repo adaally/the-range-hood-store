@@ -1,0 +1,515 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "163070018114d658e7": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2> SHOP DISHWASHERS </h2>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16354685104c21a23b": {
+      "type": "tab_collection",
+      "blocks": {
+        "16354685104c21a23b-0": {
+          "type": "collection",
+          "settings": {
+            "title": "",
+            "collection": "18-inch-dishwashers",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "16354685104c21a23b-1": {
+          "type": "collection",
+          "settings": {
+            "title": "",
+            "collection": "24-dishwashers",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "3511a7f0-07c2-4bd8-9b99-5b3bdfc27af7": {
+          "type": "collection",
+          "settings": {
+            "title": "2 Rack Dishwashers",
+            "collection": "two-rack-dishwashers",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "16354685104c21a23b-2": {
+          "type": "collection",
+          "settings": {
+            "title": "",
+            "collection": "third-rack-dishwashers",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "6fb37718-34f7-42fd-a9a1-22658bd97012": {
+          "type": "collection",
+          "settings": {
+            "title": "",
+            "collection": "panel-ready-dishwashers",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "b2988572-38d8-49b3-ba60-5e725613b8ef": {
+          "type": "collection",
+          "settings": {
+            "title": "",
+            "collection": "panel-included-dishwashers",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "99b90ffc-5b73-41e1-9f1e-be5accbb84e0": {
+          "type": "collection",
+          "settings": {
+            "title": "Dishwasher Panels",
+            "collection": "dishwasher-panels",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "5fffb857-2c60-4864-80bc-075941073f27": {
+          "type": "collection",
+          "settings": {
+            "title": "Finish Samples",
+            "collection": "dishwasher-samples",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        }
+      },
+      "block_order": [
+        "16354685104c21a23b-0",
+        "16354685104c21a23b-1",
+        "3511a7f0-07c2-4bd8-9b99-5b3bdfc27af7",
+        "16354685104c21a23b-2",
+        "6fb37718-34f7-42fd-a9a1-22658bd97012",
+        "b2988572-38d8-49b3-ba60-5e725613b8ef",
+        "99b90ffc-5b73-41e1-9f1e-be5accbb84e0",
+        "5fffb857-2c60-4864-80bc-075941073f27"
+      ],
+      "settings": {
+        "title": "BROWSE OUR DISHWASHER COLLECTION",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1648154836ff9bfc30": {
+      "type": "slideshow",
+      "blocks": {
+        "16481548365948cced-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Banner--icons_3000x1000_0005b574-8ad7-4f85-a88f-bd1d11780da2.jpg",
+            "image_mb": "shopify://shop_images/TRHS--Banner--icons_750x1100_d8df3911-1276-4185-a874-e864f52be89c.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/kitchen-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16481548365948cced-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163648512207af8b8d": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h4>SHOP ALL DISHWASHERS</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "View All Dishwashers",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "dishwashers",
+        "limit": 13,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 6.5,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16500556611074f314": {
+      "type": "rich_text",
+      "settings": {
+        "title": "MORE ABOUT DISHWASHERS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>The Range Hood Store has dishwashers to match any kitchen and fit your needs. Our dishwashers come in 18 inches and 24 inches. Personalize your washing experience with two adjustable racks and the 3rd rack for utensils for added flexibility or our compact two-rack dishwashers. Enjoy a low noise level during each wash cycle, providing complete peace of mind and sparkling clean dishes on all of our dishwasher choices. Explore the best dishwasher brands like ZLINE Kitchen and Bath, Forno Appliances, and Summit Appliance! <a href=\"https://therangehoodstore.com/a/blog/our-favorite-dishwashers-in-2022\"><span style=\"text-decoration:underline\">Check out Our Favorite Dishwashers on 2022</span></a> on our blog. We also offer panel-ready and panel-included dishwashers. Our panel-included dishwashers with over ten colors and finishes like stainless steel, matte black, white matte, and more! Try out our panel-ready models that come without a panel, so you create your own to match your kitchen's accents and color. When you purchase a dishwasher from The Range Hood Store, you know you're getting the best price and customer service! </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163069951252cc3360": {
+      "type": "banner",
+      "blocks": {
+        "16306995128bb3ad57-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Affirm--Banners--3000x300_635752c7-dbef-41bb-9b83-2769cbb99ba7.png",
+            "img_align": "center",
+            "url": "shopify://pages/affirm",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "16306995128bb3ad57-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "12",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1630699824691dd7c9": {
+      "type": "banner",
+      "blocks": {
+        "163069982300896a26-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Panel_Ready_Blog_COVER_ONLY.jpg",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/what-does-panel-ready-mean",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "What are Panel-Ready Appliances?",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        },
+        "163069982300896a26-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_How_To_Clean_Your_Dishwashe.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/how-to-clean-your-dishwasher",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "How To Clean Your Dishwasher In 7 Easy Steps",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        }
+      },
+      "block_order": [
+        "163069982300896a26-0",
+        "163069982300896a26-1"
+      ],
+      "settings": {
+        "title": "POPULAR DISHWASHER BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": true,
+        "use_shadow": true,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "163070018114d658e7",
+    "16354685104c21a23b",
+    "1648154836ff9bfc30",
+    "163648512207af8b8d",
+    "16500556611074f314",
+    "163069951252cc3360",
+    "1630699824691dd7c9"
+  ]
+}

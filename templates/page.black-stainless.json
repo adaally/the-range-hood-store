@@ -1,0 +1,659 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "163423740903612674": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1>SHOP BLACK STAINLESS</h1>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16452100204ecf3344": {
+      "type": "tab_collection",
+      "blocks": {
+        "c44637f8-e247-4d75-9d77-f055b027587a": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "title": "Kitchen Packages",
+            "collection": "black-stainless-kitchen-packages",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "16452100209d92859c-0": {
+          "type": "collection",
+          "settings": {
+            "title": "Ranges",
+            "collection": "black-stainless-steel-ranges",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "16452100209d92859c-1": {
+          "type": "collection",
+          "settings": {
+            "title": "Range Hoods",
+            "collection": "black-stainless-range-hoods",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "16452100209d92859c-2": {
+          "type": "collection",
+          "settings": {
+            "title": "Microwaves",
+            "collection": "black-stainless-microwaves",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "49e2ae03-45e1-4861-a310-619869ab5a79": {
+          "type": "collection",
+          "settings": {
+            "title": "Cooktops",
+            "collection": "black-stainless-cooktops",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "ced9b9b5-7bf8-49ac-a6d6-a6efc51824eb": {
+          "type": "collection",
+          "settings": {
+            "title": "Wall Ovens",
+            "collection": "black-stainless-wall-ovens",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "collection_RjbyAi": {
+          "type": "collection",
+          "settings": {
+            "title": "Refrigeration",
+            "collection": "black-stainless-refrigerators",
+            "limit": 4,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        }
+      },
+      "block_order": [
+        "c44637f8-e247-4d75-9d77-f055b027587a",
+        "16452100209d92859c-0",
+        "16452100209d92859c-1",
+        "16452100209d92859c-2",
+        "49e2ae03-45e1-4861-a310-619869ab5a79",
+        "ced9b9b5-7bf8-49ac-a6d6-a6efc51824eb",
+        "collection_RjbyAi"
+      ],
+      "settings": {
+        "title": "SHOP ALL BLACK STAINLESS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1634242902aa222f72": {
+      "type": "brand_list",
+      "blocks": {
+        "546cf100-73d9-45c1-8d06-73bee6f8fe77": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--web--categories--BS--Kitchen--Packages.jpg",
+            "url": "shopify://collections/black-stainless-kitchen-packages",
+            "open_link": "_blank"
+          }
+        },
+        "1634242902aa222f72-1": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Category--Banners--Range_ed2630d0-e02a-43b0-b3fc-4ad619255564.jpg",
+            "url": "shopify://collections/black-stainless-steel-ranges",
+            "open_link": "_blank"
+          }
+        },
+        "1634242902aa222f72-0": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Category--Banners--Range--Hoods_61e58051-9762-4af9-8b92-19e8f8241acc.jpg",
+            "url": "shopify://collections/black-stainless-range-hoods",
+            "open_link": "_blank"
+          }
+        },
+        "1634242902aa222f72-3": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--web--categories--BS--Microwaves.jpg",
+            "url": "shopify://collections/black-stainless-microwaves",
+            "open_link": "_blank"
+          }
+        },
+        "1634242902aa222f72-4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--web--categories--BS--Wall--Ovens.jpg",
+            "url": "shopify://collections/black-stainless-wall-ovens",
+            "open_link": "_blank"
+          }
+        }
+      },
+      "block_order": [
+        "546cf100-73d9-45c1-8d06-73bee6f8fe77",
+        "1634242902aa222f72-1",
+        "1634242902aa222f72-0",
+        "1634242902aa222f72-3",
+        "1634242902aa222f72-4"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "SHOP BY CATEGORY",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "brand_layout": "2",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "6",
+        "col_mb": "6",
+        "brand_hover": "0",
+        "loop": true,
+        "autoplay": true,
+        "au_time": 3.5,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "2",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163155264372e21412": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h3> SHOP KITCHEN PACKAGES</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "View All Products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "black-stainless-kitchen-packages",
+        "limit": 16,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "dark",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 7,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16481595636eef8e4c": {
+      "type": "slideshow",
+      "blocks": {
+        "1648159562e9a90384-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Banner--icons_3000x1000_0005b574-8ad7-4f85-a88f-bd1d11780da2.jpg",
+            "image_mb": "shopify://shop_images/TRHS--Banner--icons_750x1100_d8df3911-1276-4185-a874-e864f52be89c.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/kitchen-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1648159562e9a90384-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163060508013d890f5": {
+      "type": "banner",
+      "blocks": {
+        "163060508013d890f5-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Affirm--Banners--3000x300_635752c7-dbef-41bb-9b83-2769cbb99ba7.png",
+            "img_align": "center",
+            "url": "shopify://pages/affirm",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "163060508013d890f5-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "12",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16505606751864a3a1": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h4>MORE ABOUT BLACK STAINLESS APPLIANCES</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>At The Range Hood Store, we carry state-of-the-art black stainless steel appliances to keep your home looking great and running even better. Our wide selection of black stainless appliances includes cooktops, microwaves, ranges, and wall ovens. Need to remodel or update your entire kitchen? Look no further; we have a wide selection of black stainless steel kitchen packages at a price point you cannot beat. In addition, our black stainless<strong> </strong>steel products only come from the highest quality of stainless steel that will help fight against fingerprints and scratches. </p><p>Want to see some of our best black stainless steel products in action? Check out our <a href=\"https://therangehoodstore.com/a/blog/design-alternatives-to-a-stainless-steel-kitchen\"><span style=\"text-decoration:underline\">Design Alternatives To A Stainless Steel Kitchen </span></a>and choose the best products for your kitchen today. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631811667d79b58af": {
+      "type": "feature_columns",
+      "blocks": {
+        "1631811667d79b58af-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Fast & Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your kitchen or bath project. That's why we offer fast & free shipping, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1631811667d79b58af-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality & Reliable Service",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1631811667d79b58af-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Product Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1631811667d79b58af-0",
+        "1631811667d79b58af-1",
+        "1631811667d79b58af-2"
+      ],
+      "settings": {
+        "title": "<h3>WHY SHOP TRHS?</h3>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 20.5,
+        "fs_txt": 15,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1630605603eec75d50": {
+      "type": "banner",
+      "blocks": {
+        "1630605603eec75d50-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ZLINE_Autograph_Edition_vs_Kucht_cb3542d5-1f22-4b09-a891-1084e87e9942.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/zline-autograph-edition-vs-kucht-elegant-series",
+            "open_link": "_blank",
+            "cat_design": "2",
+            "title": "ZLINE Autograph Edition vs Kucht Elegant Series",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        },
+        "1630605603eec75d50-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Is_ZLINE_Kitchen_and_Bath_a.jpg",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/is-zline-a-good-brand",
+            "open_link": "_blank",
+            "cat_design": "2",
+            "title": "Is ZLINE Kitchen and Bath a Good Brand?",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        }
+      },
+      "block_order": [
+        "1630605603eec75d50-0",
+        "1630605603eec75d50-1"
+      ],
+      "settings": {
+        "title": "FEATURED BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": true,
+        "use_shadow": true,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 10,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "163423740903612674",
+    "16452100204ecf3344",
+    "1634242902aa222f72",
+    "163155264372e21412",
+    "16481595636eef8e4c",
+    "163060508013d890f5",
+    "16505606751864a3a1",
+    "1631811667d79b58af",
+    "1630605603eec75d50"
+  ]
+}

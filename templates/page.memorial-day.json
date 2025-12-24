@@ -1,0 +1,561 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "164497490096fe85f4": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1> SHOP MEMORIAL DAY SALES <h1></h1>\n</h1>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1650557664daec311b": {
+      "type": "slideshow",
+      "blocks": {
+        "16505576642f7aaf8d-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Memorial_Day_3000x1000px_V1.jpg",
+            "image_mb": "shopify://shop_images/TRHS_Memorial_Day_750x1100px_V1.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/memorial-day-kitchen-appliance-sale",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16505576642f7aaf8d-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16478766333a1b37fe": {
+      "type": "banner2",
+      "blocks": {
+        "164787663278e1f0f4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Banner1.jpg",
+            "url": "shopify://pages/kitchen-packages",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "164787663278e1f0f4-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Banner2.jpg",
+            "url": "shopify://collections/zline-bathroom-fixtures",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "99e9d836-5eb5-4d8e-8375-bcdf291b3f80": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Banner3.jpg",
+            "url": "shopify://collections/60-inch-ranges",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "164787663278e1f0f4-0",
+        "164787663278e1f0f4-1",
+        "99e9d836-5eb5-4d8e-8375-bcdf291b3f80"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "hoverz": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164799265436aed629": {
+      "type": "slideshow",
+      "blocks": {
+        "1647992654d09b0632-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Banner--icons_3000x1000_0005b574-8ad7-4f85-a88f-bd1d11780da2.jpg",
+            "image_mb": "shopify://shop_images/TRHS--Banner--icons_750x1100_d8df3911-1276-4185-a874-e864f52be89c.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/kitchen-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1647992654d09b0632-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "165229009104058609": {
+      "type": "brand_list",
+      "blocks": {
+        "1652290091b8b14a55-5": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Ranges.jpg",
+            "url": "shopify://collections/freestanding-range-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-3": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Microwaves.jpg",
+            "url": "shopify://collections/microwave-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Range_Hoods.jpg",
+            "url": "shopify://collections/range-hood-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-2": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Kitchen_Faucets.jpg",
+            "url": "shopify://collections/kitchen-faucet-sales",
+            "open_link": "_blank"
+          }
+        },
+        "81fa41eb-bf2e-4c8a-bf49-991cf72464b7": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Shower_Systems.jpg",
+            "url": "shopify://collections/shower-system-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-0": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Bath_Faucets.jpg",
+            "url": "shopify://collections/bathroom-faucet-sales",
+            "open_link": "_blank"
+          }
+        },
+        "1652290091b8b14a55-1": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Bath_Hardware.jpg",
+            "url": "shopify://collections/bathroom-hardware-sales",
+            "open_link": "_blank"
+          }
+        },
+        "462210ea-fea5-4604-bafc-11fb10095d25": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Sinks.jpg",
+            "url": "shopify://collections/kitchen-sink-sales",
+            "open_link": "_blank"
+          }
+        }
+      },
+      "block_order": [
+        "1652290091b8b14a55-5",
+        "1652290091b8b14a55-3",
+        "1652290091b8b14a55-4",
+        "1652290091b8b14a55-2",
+        "81fa41eb-bf2e-4c8a-bf49-991cf72464b7",
+        "1652290091b8b14a55-0",
+        "1652290091b8b14a55-1",
+        "462210ea-fea5-4604-bafc-11fb10095d25"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "brand_layout": "2",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "6",
+        "col_mb": "6",
+        "brand_hover": "0",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1645054838e80431de": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h4> SHOP BEST SELLERS <h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "VIEW ALL PRODUCTS",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "best-sellers",
+        "limit": 24,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 7,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16505601528a5a2f71": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h4> MORE ABOUT MEMORIAL DAY SALES</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>Check out The Range Hood Store’s Memorial Day Sale for amazing deals on kitchen appliances and plumbing fixtures for your home remodel. Starting Thursday, May 12th, take up to 25% off on select products and appliances. The Range Hood Store’s Memorial Day sales are the perfect time to pick up kitchen appliance packages for your kitchen featuring freestanding ranges, range hoods, microwaves, dishwashers, and more!</p><p>This Memorial Day we’ll be featuring huge discounts on shower systems, bathroom faucets, and bathroom hardware & accessories to make your bathroom remodel easy and affordable! Looking to make a bundle order? Call one of our sales representatives at <a href=\"tel:18665280571\" title=\"tel:18665280571\">1 (866) 528-0571</a> to setup a custom package for possible discounts! Find whatever you're looking for this Memorial Day at the best prices and fastest shipping with The Range Hood Store.</p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "settings": {
+        "title": "<h3>WHY SHOP TRHS?</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/What_Is_An_Outdoor_Kitchen_And_What_To_Consider.webp",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/what-is-an-outdoor-kitchen-and-what-to-consider",
+            "open_link": "_self",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        },
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Why_we_suggest_buying_Kitchen_Packages.png",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/why-we-suggest-buying-kitchen-packages",
+            "open_link": "_blank",
+            "cat_design": "1",
+            "title": "",
+            "title_2": "",
+            "txt_align": "tc",
+            "banner_align": "fl_center"
+          }
+        }
+      },
+      "block_order": [
+        "40235860-e871-4387-b2a0-a8f7d187fb68",
+        "1631124665f6ead3d4-0"
+      ],
+      "settings": {
+        "title": "<h4>FEATURED BLOGS </h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "ratio4_3",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "164497490096fe85f4",
+    "1650557664daec311b",
+    "16478766333a1b37fe",
+    "164799265436aed629",
+    "165229009104058609",
+    "1645054838e80431de",
+    "16505601528a5a2f71",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

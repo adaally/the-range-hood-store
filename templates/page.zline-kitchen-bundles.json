@@ -1,0 +1,343 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "163588754558ec3f71": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2>ZLINE Complete Your Kitchen Promotion</h2>",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>Receive a Free Knife, Knife Set or Cookware Set!</p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "100px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16480713544df43996": {
+      "type": "slideshow",
+      "blocks": {
+        "1648071354cd99579d-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/ZLINE-TRHS--Knive-Bundle--Banner--3000X1000.jpg",
+            "image_mb": "shopify://shop_images/ZLINE-TRHS--Knive-Bundle--Banner--750x1100.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://collections/zline-appliance-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1648071354cd99579d-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "541c279b-3b60-4251-8f76-149774641709": {
+      "type": "brand_list",
+      "blocks": {
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-1": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--ZLINE--KP--Knife--Set--Cookware--Bundle--1000x1500--2KP_ba83b2ee-6de0-4098-a8ba-1f5e70e322b0.jpg",
+            "url": "shopify://collections/2-piece-zline-kitchen-appliance-packages",
+            "open_link": "_blank"
+          }
+        },
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-0": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--ZLINE--KP--Knife--Set--Cookware--Bundle--1000x1500--2AKP_253502e8-89d6-46a4-b261-95d60726db5d.png",
+            "url": "shopify://collections/2-piece-autograph-edition-zline-kitchen-appliance-packages",
+            "open_link": "_blank"
+          }
+        },
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-2": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--ZLINE--KP--Knife--Set--Cookware--Bundle--1000x1500--3KP_1579dd8c-b118-468b-830c-3ed033934e86.jpg",
+            "url": "shopify://collections/3-piece-zline-kitchen-appliance-packages",
+            "open_link": "_blank"
+          }
+        },
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-3": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--ZLINE--KP--Knife--Set--Cookware--Bundle--1000x1500--3AKP_e7c993a9-13dd-4159-b199-82cb2f5c94bb.png",
+            "url": "shopify://collections/3-piece-autograph-edition-zline-kitchen-appliance-packages",
+            "open_link": "_blank"
+          }
+        },
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--ZLINE--KP--Knife--Set--Cookware--Bundle--1000x1500--4KP_25b97f44-3805-4db7-9566-d05b9cc37e15.jpg",
+            "url": "shopify://collections/4-piece-zline-kitchen-appliance-packages",
+            "open_link": "_blank"
+          }
+        },
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-5": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--ZLINE--KP--Knife--Set--Cookware--Bundle--1000x1500--5KP_03080363-b94b-4178-8367-d696cc63d1f3.jpg",
+            "url": "shopify://collections/5-piece-zline-kitchen-appliance-packages",
+            "open_link": "_blank"
+          }
+        }
+      },
+      "block_order": [
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-1",
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-0",
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-2",
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-3",
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-4",
+        "template--16002852651190__541c279b-3b60-4251-8f76-149774641709-1677867670638ca9bb-5"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "brand_layout": "1",
+        "cat_space": "30",
+        "col": "4",
+        "col_md": "6",
+        "col_mb": "6",
+        "brand_hover": "0",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "2",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163233167104d64d47": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "SHOP ALL BUNDLES",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "kitchen-appliance-packages",
+        "limit": 21,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1 tc",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "2",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "f525242f-3712-48c9-9968-156c2ca049a4": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2>ZLINE Kitchen Package Bundle Promotion</h2>",
+        "sub_title": "Terms & Conditions",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "a6fbe7a9-523e-4330-9653-4f6e209ec7e3": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<p><span style=\"font-weight: 400;\">1. With the purchase of any qualifying kitchen appliance packages</span> <span style=\"font-weight: 400;\">at full advertised price, a customer may receive a complementary ZLINE Knife/Knife Set or Cookware Set, free of charge. </span></p>\n<p style=\"padding-left: 40px;\"><span style=\"font-weight: 400;\">a. Applicable to pre-selected packages offered online or packages offered through an authorized retailer. Custom ZLINE Kitchen Appliance Packages that qualify for this promotion must include at least one (1) ZLINE French Door or Built-In Refrigerator, Professional Range, Single or Double Wall Oven, or Dishwasher,  and an accommodating ZLINE Large Appliance*. </span></p>\n<p style=\"padding-left: 40px;\"><span style=\"font-weight: 400;\">b. Knife/Knife Set and/or Cookware Set will be dependent on the tier of promotion based on appliances present in a given package offered through an authorized retailer.</span></p>\n<p style=\"padding-left: 80px;\"><span style=\"font-weight: 400;\">*ZLINE large appliances include all kitchen appliances except sinks, faucets, shower systems</span></p>\n<p> </p>\n<p><span style=\"font-weight: 400;\">2. Offer valid only through authorized ZLINE dealers and e-commerce businesses. Discount resellers or individual sales from any other seller offering ZLINE are not eligible to offer this promotion. </span></p>\n<p> </p>\n<p><span style=\"font-weight: 400;\">3. Inventory/availability for select Knives/Knife Sets and/or Cookware Sets are subject to change and may do so at any point during the course of the promotional period. If there is a particular Cookware product that is out of stock, ZLINE will provide the option to either choose an alternative or wait until the given item is available. Once available, the item will ship out to the address the customer provided upon purchasing unless otherwise specified.</span></p>\n<p> </p>\n<p><span style=\"font-weight: 400;\">4. Promotional Knife/Knife Sets and/or Cookware must be included in the same order, and ship out with the ZLINE Appliance Package being purchased, if in stock.</span></p>\n<p> </p>\n<p><span style=\"font-weight: 400;\">5. This promotion is valid from </span><strong>3/1/2023</strong><span style=\"font-weight: 400;\"> until </span><strong>4/30/2023</strong><span style=\"font-weight: 400;\">. </span></p>\n<p> </p>\n<p><span style=\"font-weight: 400;\">6. All products and their respective warranties are offered “as is” and are not modified in any way due to this promotional offering. Any warranties offered from a retailer are managed by the retailer solely and ZLINE does not take responsibility for extended warranties. </span></p>",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1632332875d172543f": {
+      "type": "feature_columns",
+      "blocks": {
+        "1632332875d172543f-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Why_we_suggest_buying_Kitchen_Packages.png",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "https://therangehoodstore.com/a/blog/why-we-suggest-buying-kitchen-packages",
+            "open_link": "_self",
+            "btn_style": "1"
+          }
+        },
+        "1632332875d172543f-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/The_Best_Steps_To_Follow_Before_Buying_Appliances.png",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "https://therangehoodstore.com/a/blog/things-to-consider-before-purchasing-appliances",
+            "open_link": "_self",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1632332875d172543f-0",
+        "1632332875d172543f-1"
+      ],
+      "settings": {
+        "title": "<h4>POPULAR BLOGS</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "6",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tl",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "163588754558ec3f71",
+    "16480713544df43996",
+    "541c279b-3b60-4251-8f76-149774641709",
+    "163233167104d64d47",
+    "f525242f-3712-48c9-9968-156c2ca049a4",
+    "a6fbe7a9-523e-4330-9653-4f6e209ec7e3",
+    "1632332875d172543f"
+  ]
+}

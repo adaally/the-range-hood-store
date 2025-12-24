@@ -1,0 +1,207 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "1643761934820c618c": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1>Price Match Guarantee</h1>",
+        "sub_title": "Have 100% Confidence you're getting the absolute best price on your purchase today!",
+        "sub_font": "1",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1643761961bc289056": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"h3\">Why Price-Match Our Competitors?</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>At The Range Hood Store, we're dedicated to complete customer satisfaction. Discount codes, price matching, and promotional pricing can not be applied to purchases retroactively after the customer has already purchased, and may only be applied to future purchases within the discount code or promotion lifespan. Shipping fees are nonrefundable. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "0px,50px,0px,50px",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1643761994716318b0": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"h3\">Shop With Confidence</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>No need to hassle searching the entire web or running to various stores to find the best deal. The Range Hood Store is here to ensure you will get the best price without having to bargain and stress about who has the best price. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1643762044c118d3d1": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"h3\">How Does the Price Match Work?</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>Simple as 1, 2, 3.<br/><br/>If you find another authorized retailer who's selling the same product at a lower price. Simply contact us, provide us the competitor's link to product and we will credit you the difference. <br/><br/>Yep, that easy.</p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164376208363ef8463": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"h3\">Terms and Conditions</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>The competitor must be an Authorized Retailer of the item. Discounter or auction websites like eBay, Overstock etc. don't apply. Product must be new and match same specifications (original). Does not apply to promotions such as rebates, buy one get one free etc. Price match does not apply to out of stock items. Price match includes tax and shipping (if charged).</p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1643762124dc8ce239": {
+      "type": "testimonials",
+      "blocks": {
+        "16437621242592008d-0": {
+          "type": "quote",
+          "settings": {
+            "content": "<p>Their customer service and sales team were super helpful. I was able to find what I was looking for quickly and easily match the price I found elsewhere. It's nice when you're able to get all your appliances from one retailer.</p>",
+            "title": "Elliot Schimel",
+            "pos": "",
+            "rating": 5
+          }
+        },
+        "16437621242592008d-1": {
+          "type": "quote",
+          "settings": {
+            "content": "<p>Working with The Range Hood Store has been painless, because you can actually speak to a real person on the phone!!! Very rare these days. They're knowledgeable and you can tell the have lots of experience.</p>",
+            "title": "Alaa Khassa",
+            "pos": "",
+            "rating": 5
+          }
+        },
+        "16437621242592008d-2": {
+          "type": "quote",
+          "settings": {
+            "content": "<p>I love this retailer because they honor their customers with respect. I was able to get a partial refund on a range I purchased because it went on sale a week after. Wish more companies would do this!!</p>",
+            "title": "Yoanna Greg",
+            "pos": "",
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "16437621242592008d-0",
+        "16437621242592008d-1",
+        "16437621242592008d-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Our 5-Star Testimonials",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_12",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "layout_des": "1",
+        "ter_des": "3",
+        "col_pr": "4",
+        "col_pr_tb": "4",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "2",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "#ffffff",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "164376230784a322e0": {
+      "type": "store_info",
+      "disabled": true,
+      "settings": {
+        "max_width": 700,
+        "html": "<h3>The Range Hood Store</h3><p>PO Box 8007, Reno NV, 89507</p><div class=\"separate\"></div><h4>Opening Hours</h4><p>Monday to Friday: 8:30 AM – 5:30 PM PST</p>",
+        "use_pr": false,
+        "img_align": "center",
+        "cl_heading": "#ffffff",
+        "bg_cl": "#999999",
+        "cl_opacity": 80,
+        "layout": "nt_full",
+        "cl_bg": "#f5f5f5",
+        "mg": "",
+        "pd": "120px,,120px,",
+        "mg_mb": "",
+        "pd_mb": "50px,,50px,"
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "1643761934820c618c",
+    "1643761961bc289056",
+    "1643761994716318b0",
+    "1643762044c118d3d1",
+    "164376208363ef8463",
+    "1643762124dc8ce239",
+    "164376230784a322e0"
+  ]
+}

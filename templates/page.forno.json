@@ -1,0 +1,496 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "16334543216059bf4e": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h1>FORNO APPLIANCES </h1>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "1",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "100px,100px,35px,100px",
+        "mg_mb": "",
+        "pd_mb": ",5px,-10px,5px"
+      }
+    },
+    "1650648006ee85e909": {
+      "type": "banner2",
+      "blocks": {
+        "165064800564714b9d-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_FORNO_LandingPage_570x630_V1.jpg",
+            "url": "shopify://pages/kitchen-packages",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "165064800564714b9d-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_FORNO_LandingPage_570x300_V2.jpg",
+            "url": "shopify://collections/forno-wine-refrigeration",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        },
+        "57dceb2f-4b3a-4e99-8c96-f9983c51b2fa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_FORNO_LandingPage_570x300_V1.jpg",
+            "url": "https://therangehoodstore.com/a/blog/what-is-white-glove-delivery",
+            "open_link": "_self",
+            "col_pr": "6",
+            "col_pr_tb": "6",
+            "col_pr_mb": "12",
+            "html": "",
+            "cap_v_pos": 50,
+            "cap_h_pos": 50,
+            "txt_align": "tc",
+            "cl_txt": "#ffffff",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "165064800564714b9d-0",
+        "165064800564714b9d-1",
+        "57dceb2f-4b3a-4e99-8c96-f9983c51b2fa"
+      ],
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "hoverz": false,
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "163111897627fcac0e": {
+      "type": "featured_collection_owl",
+      "settings": {
+        "title": "<h2 class=\"h4\">SHOP ALL FORNO APPLIANCES</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all kitchen faucets",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "forno-appliances",
+        "limit": 20,
+        "space": 30,
+        "use_pagination": "view-all",
+        "btn_rd": true,
+        "btn_icon": false,
+        "btn_style": "default",
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": true,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16427165071eef28ac": {
+      "type": "collection-list_packery",
+      "blocks": {
+        "16427165079a8b4709-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "forno-range-hoods",
+            "image": "shopify://shop_images/FRHRE5312-44-Live.jpg",
+            "img_align": "top",
+            "title": "RANGE HOODS",
+            "url": ""
+          }
+        },
+        "16427165079a8b4709-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "forno-cooktops",
+            "image": "shopify://shop_images/Untitled_design_-_2022-05-03T115004.792.png",
+            "img_align": "center",
+            "title": "COOKTOPS",
+            "url": ""
+          }
+        },
+        "16427165079a8b4709-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "forno-refrigerators",
+            "image": "shopify://shop_images/FFFFD1933_live_100519_web-600x448.jpg",
+            "img_align": "center",
+            "title": "REFRIGERATORS",
+            "url": ""
+          }
+        },
+        "16427165079a8b4709-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "forno-ranges",
+            "image": "shopify://shop_images/FFSGS6187-48-live_web.jpg",
+            "img_align": "center",
+            "title": "RANGES",
+            "url": ""
+          }
+        },
+        "92b5b448-e489-4801-b144-519b1fb4dc91": {
+          "type": "collection",
+          "settings": {
+            "collection": "forno-microwaves",
+            "image": "shopify://shop_images/Screen_Shot_2022-05-03_at_2.02.24_PM.png",
+            "img_align": "center",
+            "title": "MICROWAVES",
+            "url": ""
+          }
+        },
+        "90af0c2d-f994-499f-be13-c6b59b315da0": {
+          "type": "collection",
+          "settings": {
+            "collection": "forno-dishwashers",
+            "image": "shopify://shop_images/Screen_Shot_2022-05-03_at_1.59.50_PM.png",
+            "img_align": "center",
+            "title": "DISHWASHERS",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "16427165079a8b4709-1",
+        "16427165079a8b4709-3",
+        "16427165079a8b4709-2",
+        "16427165079a8b4709-0",
+        "92b5b448-e489-4801-b144-519b1fb4dc91",
+        "90af0c2d-f994-499f-be13-c6b59b315da0"
+      ],
+      "settings": {
+        "title": "<h2 class=\"h3\">SHOP ALL FORNO APPLIANCES</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "hoverz": true,
+        "cat_design": "6",
+        "cat_space": "30",
+        "spn_txt": "Shop now",
+        "pr_txt": "products",
+        "cat_lay4": 1,
+        "cat_lay5": 1,
+        "hidden": false,
+        "cp_code": false,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1648054231397072b8": {
+      "type": "slideshow",
+      "blocks": {
+        "1648054231bc9bcf1a-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/TRHS--Banner--icons_3000x1000_0005b574-8ad7-4f85-a88f-bd1d11780da2.jpg",
+            "image_mb": "shopify://shop_images/TRHS--Banner--icons_750x1100_d8df3911-1276-4185-a874-e864f52be89c.jpg",
+            "image_description": "Call to build your own bundle to customize and save at 1-866-528-0571.",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "shopify://pages/kitchen-packages",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1648054231bc9bcf1a-0"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1650057099431d51e1": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2 class=\"h4\">MORE ABOUT FORNO APPLIANCES</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>When the FORNO line of products was created, it had only one goal in mind: To provide the best state-of-the-art kitchen appliances to consumers at a fraction of current retail prices. We are proud to present to you a new era of appliances that will revolutionize your kitchen!</p><p>Shop for a variety of appliances including ranges, range hoods, refrigerators, wine cellars, dishwashers, and microwaves. Save up to 30% off when you bundle your Forno appliances in a kitchen package.</p><p>In-stock items are delivered within 1-2 weeks, so you’ll never be stuck waiting months for your appliances! Curious if Forno is a good brand? Check out our blog <a href=\"https://therangehoodstore.com/a/blog/is-forno-appliances-a-good-brand\" target=\"_blank\" title=\"https://therangehoodstore.com/a/blog/is-forno-appliances-a-good-brand\"><strong>Is Forno Appliances a Good Brand?</strong> here.</a></p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1637185718da95c942": {
+      "type": "feature_columns",
+      "blocks": {
+        "1637185718fa02baee-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Free Shipping",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1637185718fa02baee-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1637185718fa02baee-0",
+        "1637185718fa02baee-1",
+        "1637185718fa02baee-2"
+      ],
+      "settings": {
+        "title": "<h2 class=\"h3\">WHY SHOP TRHS?</h2>",
+        "title_tag": "h2",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631124665f6ead3d4": {
+      "type": "banner",
+      "blocks": {
+        "1631124665f6ead3d4-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Forno_Range_Spotlight_Blog.jpg",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/forno-range-spotlight",
+            "open_link": "_blank",
+            "cat_design": "2",
+            "title": "Forno Range Spotlight",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        },
+        "40235860-e871-4387-b2a0-a8f7d187fb68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/TRHS_Is_Forno_Appliances_a_Good.jpg",
+            "img_align": "center",
+            "url": "https://therangehoodstore.com/a/blog/is-forno-appliances-a-good-brand",
+            "open_link": "_self",
+            "cat_design": "2",
+            "title": "Is Forno  a Good Brand?",
+            "title_2": "",
+            "txt_align": "tl",
+            "banner_align": "fl_right"
+          }
+        }
+      },
+      "block_order": [
+        "1631124665f6ead3d4-0",
+        "40235860-e871-4387-b2a0-a8f7d187fb68"
+      ],
+      "settings": {
+        "title": "<h2 class=\"h5\">FEATURED FORNO BLOGS</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "ratio1_1",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": true,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 15,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "16334543216059bf4e",
+    "1650648006ee85e909",
+    "163111897627fcac0e",
+    "16427165071eef28ac",
+    "1648054231397072b8",
+    "1650057099431d51e1",
+    "1637185718da95c942",
+    "1631124665f6ead3d4"
+  ]
+}

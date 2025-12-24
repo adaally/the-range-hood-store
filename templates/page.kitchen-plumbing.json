@@ -1,0 +1,452 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "new-page": {
+      "type": "new-page",
+      "settings": {}
+    },
+    "1631116605c04c5304": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h2> Kitchen Plumbing Fixtures <h2></h2>\n</h2>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16385547554143ecaa": {
+      "type": "tab_collection",
+      "blocks": {
+        "1638554755d369bcd6-1": {
+          "type": "collection",
+          "settings": {
+            "title": "Kitchen Sinks",
+            "collection": "kitchen-sinks",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "1638554755d369bcd6-0": {
+          "type": "collection",
+          "settings": {
+            "title": "Kitchen Faucets",
+            "collection": "kitchen-faucets",
+            "limit": 8,
+            "space": 30,
+            "use_pagination": "view-all",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "e5c32d63-7897-4fb0-bdfe-cd0d4db0fdca": {
+          "type": "collection",
+          "settings": {
+            "title": "Pot Fillers",
+            "collection": "pot-fillers",
+            "limit": 12,
+            "space": 30,
+            "use_pagination": "none",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        },
+        "e72fdd53-6c2c-4b12-8290-9b170c632114": {
+          "type": "collection",
+          "settings": {
+            "title": "Drink Faucets",
+            "collection": "drink-faucets",
+            "limit": 12,
+            "space": 30,
+            "use_pagination": "none",
+            "use_bar_lm": true,
+            "btn_rd": true,
+            "btn_icon": false,
+            "btn_style": "default",
+            "col_pr": "3",
+            "col_pr_tb": "3",
+            "col_pr_mb": "6",
+            "pr_des": "1",
+            "show_vendor": false,
+            "use_cdt": false,
+            "round_cd": false,
+            "cdt_des": "1",
+            "use_eq_height": false,
+            "image_ratio": "ratio_nt",
+            "image_size": "nt_cover",
+            "image_position": "8"
+          }
+        }
+      },
+      "block_order": [
+        "1638554755d369bcd6-1",
+        "1638554755d369bcd6-0",
+        "e5c32d63-7897-4fb0-bdfe-cd0d4db0fdca",
+        "e72fdd53-6c2c-4b12-8290-9b170c632114"
+      ],
+      "settings": {
+        "title": "<h4>SHOP BY CATEGORY<h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "des_tab": "2",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1631115741cdf3a0ca": {
+      "type": "banner_collection",
+      "blocks": {
+        "1631115741cdf3a0ca-0": {
+          "type": "img",
+          "settings": {
+            "image": "shopify://shop_images/DtE4giow.jpg",
+            "pos_img": "center center",
+            "size_img": "cover",
+            "link_img1": "https://therangehoodstore.com/a/blog/how-to-transform-your-bathroom-5-tips",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 50,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none"
+          }
+        }
+      },
+      "block_order": [
+        "1631115741cdf3a0ca-0"
+      ],
+      "settings": {
+        "title": "<h4> POPULAR KITCHEN SINKS <h4></h4>\n</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "btn_title": "See all products",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "collection": "sinks",
+        "limit": 4,
+        "space": 30,
+        "col_pr": "6",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "show_border": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": false,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": "",
+        "img_pos": "left",
+        "se_height": "default",
+        "se_height_tb": "500px",
+        "se_height_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1"
+      }
+    },
+    "163069951252cc3360": {
+      "type": "banner",
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_space": "30",
+        "image_ratio": "auto",
+        "col": "12",
+        "col_md": "6",
+        "col_mb": "12",
+        "hoverz": false,
+        "use_shadow": false,
+        "cl_txt": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1650560394e467b80f": {
+      "type": "rich_text",
+      "settings": {
+        "title": "<h4>MORE ABOUT KITCHEN PLUMBING</h4>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "content": "<p>The Range Hood Store's wide selection of kitchen plumbing fixtures offers you many options and makes it easy to create the kitchen you want at the price you'll love. <a href=\"https://therangehoodstore.com/a/blog/you-should-own-a-zline-fireclay-kitchen-sink\"><span style=\"text-decoration:underline\">Our Why You Need A Fireclay Sink</span></a> blog is a significant first step to developing ideas for your space. From wall-mounted pot fillers to pull-out spray kitchen faucets and even black matte kitchen faucets, The Range Hood Store has you covered for your kitchen  remodel. </p><p>Our kitchen plumbing is designed to be both beautiful and functional. The Range Hood Store carries kitchen sinks, including drop-in apron-front farmhouse and drop-in in stainless steel, fireclay, copper, white matte, white gloss, and charcoal finished kitchen sinks. Our Kitchen faucets come in many styles and finishes, including pull-down, drink faucets, spray,  wall-mounted, and soap dispensers. Perfect for any style and any plumbing. We also offer finishes in matte black, chrome, oil-rubbed bronze, brushed nickel, polished gold, and copper. </p>",
+        "align": "tc",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1638557715d8dfe4a5": {
+      "type": "feature_columns",
+      "blocks": {
+        "1638557715f1821a3d-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/9JRBIndg.png",
+            "title": "Extended Warranties",
+            "text": "<p>Our products and service are only as good as the warranty that backs them. We offer 3 and 5-year Extended Warranty Plans on most products to offer the most comprehensive service.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1638557715f1821a3d-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/QCjMtnJA.png",
+            "title": "Fast & Free Shipping*",
+            "text": "<p>We understand that time and convenience mean everything to you and your home renovation. That's why we offer fast & free shipping on most products, where all items will ship the next business day when in stock.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "1638557715f1821a3d-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/NZTACZLg.png",
+            "title": "Quality Customer Care",
+            "text": "<p>Our team will work diligently with you to make your shopping experience as simple as possible. Trained experts will help you find the right product, and make sure you're getting the best price on it - every time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "1638557715f1821a3d-0",
+        "1638557715f1821a3d-1",
+        "1638557715f1821a3d-2"
+      ],
+      "settings": {
+        "title": "<h3>WHY SHOP TRHS?</h3>",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "4",
+        "col_mb": "12",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16311264500f17afda": {
+      "type": "feature_columns",
+      "blocks": {
+        "9e6800a0-b388-4319-9388-162d964f56fe": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Kitchen_Remodeling_Tips.png",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "https://therangehoodstore.com/a/blog/kitchen-remodeling-tips",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        },
+        "16311264500f17afda-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Square_2.jpg",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "https://therangehoodstore.com/a/blog/replace-your-kitchen-sink-the-right-way",
+            "open_link": "_blank",
+            "btn_style": "1"
+          }
+        }
+      },
+      "block_order": [
+        "9e6800a0-b388-4319-9388-162d964f56fe",
+        "16311264500f17afda-0"
+      ],
+      "settings": {
+        "title": "FEATURED BLOGS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "section_layout": "1",
+        "cat_space": "30",
+        "col": "6",
+        "col_md": "6",
+        "col_mb": "6",
+        "pos_text": "default",
+        "space": 20,
+        "align_text": "tc",
+        "fs_hd": 22,
+        "fs_txt": 14,
+        "w_img": 0,
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "new-page",
+    "1631116605c04c5304",
+    "16385547554143ecaa",
+    "1631115741cdf3a0ca",
+    "163069951252cc3360",
+    "1650560394e467b80f",
+    "1638557715d8dfe4a5",
+    "16311264500f17afda"
+  ]
+}
